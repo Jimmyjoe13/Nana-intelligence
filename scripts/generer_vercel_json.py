@@ -40,8 +40,9 @@ for i, slug in ids.items():
 redirects = []
 for old, new in LEGACY.items():
     base = old.rstrip("/")
-    # Les .html n'ont pas de variante avec slash ; les autres sont couverts avec et sans slash final
-    variantes = [base] if base.endswith(".html") else [base, base + "/"]
+    # trailingSlash: true -> Vercel ajoute d'abord le slash (308), donc seule la variante avec slash est utile.
+    # Les .html n'ont pas de variante avec slash.
+    variantes = [base] if base.endswith(".html") else [base + "/"]
     for v in variantes:
         redirects.append({"source": v, "destination": new, "statusCode": 301})
 

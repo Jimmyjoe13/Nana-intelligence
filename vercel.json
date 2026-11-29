@@ -3,18 +3,8 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/agence-lead-generation-marseille",
-      "destination": "/agence-lead-generation/marseille/",
-      "statusCode": 301
-    },
-    {
       "source": "/agence-lead-generation-marseille/",
       "destination": "/agence-lead-generation/marseille/",
-      "statusCode": 301
-    },
-    {
-      "source": "/agence-lead-generation-aix",
-      "destination": "/agence-lead-generation/aix-en-provence/",
       "statusCode": 301
     },
     {
@@ -23,28 +13,13 @@
       "statusCode": 301
     },
     {
-      "source": "/agence-lead-generation-toulon",
-      "destination": "/agence-lead-generation/toulon/",
-      "statusCode": 301
-    },
-    {
       "source": "/agence-lead-generation-toulon/",
       "destination": "/agence-lead-generation/toulon/",
       "statusCode": 301
     },
     {
-      "source": "/agence-lead-generation-nice",
-      "destination": "/agence-lead-generation/nice/",
-      "statusCode": 301
-    },
-    {
       "source": "/agence-lead-generation-nice/",
       "destination": "/agence-lead-generation/nice/",
-      "statusCode": 301
-    },
-    {
-      "source": "/agence-lead-generation/aix",
-      "destination": "/agence-lead-generation/aix-en-provence/",
       "statusCode": 301
     },
     {
@@ -73,18 +48,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/guide-cold-emailing-b2b-2026",
-      "destination": "/blog/guide-cold-emailing-b2b-sans-spam-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/guide-cold-emailing-b2b-2026/",
       "destination": "/blog/guide-cold-emailing-b2b-sans-spam-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/icp-b2b-methode-client-ideal-2026",
-      "destination": "/blog/icp-b2b-methode-client-ideal/",
       "statusCode": 301
     },
     {
@@ -93,18 +58,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/lead-generation-linkedin-b2b-2026-methode-agenda-sans-spammer",
-      "destination": "/blog/lead-generation-linkedin-b2b-remplir-agenda/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/lead-generation-linkedin-b2b-2026-methode-agenda-sans-spammer/",
       "destination": "/blog/lead-generation-linkedin-b2b-remplir-agenda/",
-      "statusCode": 301
-    },
-    {
-      "source": "/scraper-b2b",
-      "destination": "/services/scraping-b2b/",
       "statusCode": 301
     },
     {
@@ -143,18 +98,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/1",
-      "destination": "/blog/agence-prospection-b2b-ou-commercial-interne/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/1/",
       "destination": "/blog/agence-prospection-b2b-ou-commercial-interne/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/2",
-      "destination": "/blog/guide-cold-emailing-b2b-sans-spam-2026/",
       "statusCode": 301
     },
     {
@@ -163,18 +108,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/3",
-      "destination": "/blog/scraping-b2b-accelerer-ventes/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/3/",
       "destination": "/blog/scraping-b2b-accelerer-ventes/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/4",
-      "destination": "/blog/automatiser-prospection-b2b-ia/",
       "statusCode": 301
     },
     {
@@ -183,18 +118,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/5",
-      "destination": "/blog/automatisation-sales-pme-guide-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/5/",
       "destination": "/blog/automatisation-sales-pme-guide-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/6",
-      "destination": "/blog/lead-generation-linkedin-b2b-remplir-agenda/",
       "statusCode": 301
     },
     {
@@ -203,18 +128,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/7",
-      "destination": "/blog/icp-b2b-methode-client-ideal/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/7/",
       "destination": "/blog/icp-b2b-methode-client-ideal/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/8",
-      "destination": "/blog/trouver-des-clients-b2b-5-methodes/",
       "statusCode": 301
     },
     {
@@ -223,18 +138,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/9",
-      "destination": "/blog/externaliser-prospection-commerciale-b2b/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/9/",
       "destination": "/blog/externaliser-prospection-commerciale-b2b/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/10",
-      "destination": "/blog/strategie-lead-generation-pme-paca/",
       "statusCode": 301
     },
     {
@@ -243,18 +148,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/11",
-      "destination": "/blog/tendances-automatisation-ia-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/11/",
       "destination": "/blog/tendances-automatisation-ia-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/12",
-      "destination": "/blog/choisir-agence-prospection-commerciale-b2b/",
       "statusCode": 301
     },
     {
@@ -263,18 +158,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/13",
-      "destination": "/blog/scripts-cold-emailing-b2b-qui-convertissent/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/13/",
       "destination": "/blog/scripts-cold-emailing-b2b-qui-convertissent/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/14",
-      "destination": "/blog/multiplier-rendez-vous-qualifies-linkedin-b2b/",
       "statusCode": 301
     },
     {
@@ -283,18 +168,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/15",
-      "destination": "/blog/generation-leads-b2b-automatisee-pipeline/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/15/",
       "destination": "/blog/generation-leads-b2b-automatisee-pipeline/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/16",
-      "destination": "/blog/orchestration-multi-agents-prospection-b2b/",
       "statusCode": 301
     },
     {
@@ -303,18 +178,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/17",
-      "destination": "/blog/automatiser-veille-strategique-ia-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/17/",
       "destination": "/blog/automatiser-veille-strategique-ia-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/18",
-      "destination": "/blog/agents-ia-autonomes-b2b-gouvernance-donnees/",
       "statusCode": 301
     },
     {
@@ -323,18 +188,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/19",
-      "destination": "/blog/benchmarks-taux-ouverture-cold-email-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/19/",
       "destination": "/blog/benchmarks-taux-ouverture-cold-email-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/20",
-      "destination": "/blog/scraping-linkedin-legal-rgpd-b2b/",
       "statusCode": 301
     },
     {
@@ -343,18 +198,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/21",
-      "destination": "/blog/audit-prospection-commerciale-pme-fuites-pipeline/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/21/",
       "destination": "/blog/audit-prospection-commerciale-pme-fuites-pipeline/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/22",
-      "destination": "/blog/workflow-automatisation-sales-b2b-crm-enrichissement/",
       "statusCode": 301
     },
     {
@@ -363,18 +208,8 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/23",
-      "destination": "/blog/actualite-ia-septembre-2026-pivots-prospection/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/23/",
       "destination": "/blog/actualite-ia-septembre-2026-pivots-prospection/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/24",
-      "destination": "/blog/agents-autonomes-veille-augmentee-automatisation-2026/",
       "statusCode": 301
     },
     {
@@ -383,28 +218,13 @@
       "statusCode": 301
     },
     {
-      "source": "/blog/25",
-      "destination": "/blog/prix-agence-prospection-commerciale-b2b/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/25/",
       "destination": "/blog/prix-agence-prospection-commerciale-b2b/",
       "statusCode": 301
     },
     {
-      "source": "/blog/26",
-      "destination": "/blog/convergence-rpa-ia-automatisation-processus-2026/",
-      "statusCode": 301
-    },
-    {
       "source": "/blog/26/",
       "destination": "/blog/convergence-rpa-ia-automatisation-processus-2026/",
-      "statusCode": 301
-    },
-    {
-      "source": "/blog/27",
-      "destination": "/blog/hyper-automatisation-no-code-ia-2026/",
       "statusCode": 301
     },
     {
