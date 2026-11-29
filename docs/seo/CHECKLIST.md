@@ -17,6 +17,9 @@ Mise à jour : 29/11/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 - [x] GitHub Pages coupé, Vercel relié au dépôt (une branche = un aperçu, `main` = mise en ligne)
 - [x] Sitemap resoumis dans Search Console (41 URL, 0 erreur)
 - [x] Skills de l'équipe Web alignés : skill `seo-strategie` avec garde-fous, `keywords.py` sur `docs/seo/`, suivi Vercel, actualité IA désactivée
+- [x] Page « À propos » : nom corrigé (Jimmy Gay)
+- [x] Formulaire de contact : notification Telegram réparée (plantait sur certains caractères) et chaque envoi inscrit au CRM
+      (contact + téléphone + message, via Sam) — conversions du site enfin traçables
 
 ## À faire — technique (semaines 1 et 2)
 
