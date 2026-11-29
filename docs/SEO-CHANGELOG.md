@@ -10,6 +10,14 @@ Ce fichier est la source de vérité pour la coordination SEO entre agents (Code
 - Exclure les URLs numériques héritées `/blog/{id}` du référencement (canoniques vers les nouveaux slugs sémantiques).
 - Garder les pages villes comme hub de conversion avec CTA `generate_lead` actif.
 
+## 2026-11-29 - Migration GitHub Pages -> Vercel (T02, T03, T04)
+
+- Hébergement : projet Vercel `nana-intelligence`, DNS OVH basculé (A racine 76.76.21.21, `www` en CNAME Vercel, 301 vers la racine). Messagerie et sous-domaines du VPS inchangés. Retour arrière : `scripts/bascule_dns_vercel.py --rollback` (+ réactiver GitHub Pages).
+- Redirections : 46 anciennes URL en vraies 301 dans `vercel.json` (généré par `scripts/generer_vercel_json.py`) : `/blog/1/` à `/blog/27/` vers les slugs, pages villes à tiret, `.html`, `/scraper-b2b`. Plus de redirection JavaScript dans la page 404.
+- `/design-system` : `X-Robots-Tag: noindex, nofollow`. En-têtes de sécurité repris de l'ancien `_headers`.
+- GitHub Pages désactivé (site supprimé, workflow `nextjs.yml` désactivé par l'API). Sitemap resoumis dans GSC.
+- Vérifié en ligne : 41/41 URL du sitemap en 200, certificat Let's Encrypt, `http` et `www` redirigés.
+
 ## 2026-09-29 - Audit + Quick wins P1 et P2
 
 - Audit GSC/GA4/SEOJuice complet : rapport genere dans `reports/Audit-Performance-GA4-GSC-2026-09.md` (non versionné, presentation du rapport sur demande).
