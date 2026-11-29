@@ -12,7 +12,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   alternates: { canonical: "/about/" },
   title: "À Propos de Nana Intelligence | Agence B2B Marseille",
-  description: "Découvrez Nana Intelligence, agence de prospection commerciale B2B à Marseille. Fondée par Jimmy Khotsombat, expert en Cold Emailing & Automatisation.",
+  description: "Découvrez Nana Intelligence, agence de prospection commerciale B2B à Marseille. Fondée par Jimmy Gay, expert en Cold Emailing & Automatisation.",
   keywords: [
     "nana intelligence marseille",
     "agence lead generation b2b",
@@ -27,14 +27,14 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AboutPage",
   "name": "À Propos — Nana Intelligence",
-  "description": "Découvrez Nana Intelligence, agence de prospection B2B à Marseille. Fondateur Jimmy Khotsombat, expert en Cold Emailing, Scraping et Automatisation Sales.",
+  "description": "Découvrez Nana Intelligence, agence de prospection B2B à Marseille. Fondateur Jimmy Gay, expert en Cold Emailing, Scraping et Automatisation Sales.",
   "mainEntity": {
     "@type": "Organization",
     "name": "Nana Intelligence",
     "url": "https://nana-intelligence.fr",
     "founder": {
       "@type": "Person",
-      "name": "Jimmy Khotsombat",
+      "name": "Jimmy Gay",
       "jobTitle": "Fondateur & Lead Engineer"
     }
   }
@@ -73,7 +73,7 @@ export default function AboutPage() {
              <div className="aspect-square border-[1.5px] border-ink relative overflow-hidden bg-cream grayscale hover:grayscale-0 transition-all duration-700 group">
                 <Image 
                   src={teamMembers[0].image} 
-                   alt="Jimmy Khotsombat - Fondateur Nana Intelligence, expert Lead Generation B2B à Marseille" 
+                   alt="Jimmy Gay - Fondateur Nana Intelligence, expert Lead Generation B2B à Marseille" 
                   fill 
                   className="object-cover"
                   unoptimized
