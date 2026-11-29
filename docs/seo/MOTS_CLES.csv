@@ -1,0 +1,102 @@
+﻿mot_cle;cluster;intention;demande_estimee;page_cible;priorite;position_gsc;impressions_16m;statut
+agence cold email;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;35.8;8;à faire
+agence cold emailing;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;;0;à faire
+agence cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
+prestataire cold emailing;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
+prestataire cold email b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
+cold emailing b2b;C1 Agence cold email;Mixte;Moyenne;/services/cold-emailing-b2b/;P1;20.7;6;à faire
+campagne cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;47.1;29;à faire
+externaliser cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;à faire
+agence emailing b2b;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P2;43.5;2;à faire
+agence prospection email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;à faire
+freelance cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P3;;0;à faire
+setup cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
+infrastructure cold email;C2 Setup & infrastructure;Mixte;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
+mise en place cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
+configuration cold email;C2 Setup & infrastructure;Informationnelle;Faible;/services/setup-cold-email/ (à créer);P2;;0;à faire
+nom de domaine cold email;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P1;;0;à faire
+domaine secondaire prospection;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P2;;0;à faire
+combien de boîtes mail pour cold email;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P2;;0;à faire
+boîtes mail prospection;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P2;;0;à faire
+spf dkim dmarc cold email;C2 Setup & infrastructure;Informationnelle;Faible;/blog/spf-dkim-dmarc-prospection/ (à créer);P2;;0;à faire
+configurer spf dkim dmarc;C2 Setup & infrastructure;Informationnelle;Moyenne;/blog/spf-dkim-dmarc-prospection/ (à créer);P3;;0;à faire
+délivrabilité cold email;C3 Délivrabilité;Informationnelle;Faible;/blog/delivrabilite-cold-email/ (à créer);P1;;0;à faire
+délivrabilité email b2b;C3 Délivrabilité;Informationnelle;Faible;/blog/delivrabilite-cold-email/ (à créer);P2;;0;à faire
+cold email spam;C3 Délivrabilité;Informationnelle;Faible;/blog/delivrabilite-cold-email/ (à créer);P2;;0;à faire
+pourquoi mes mails arrivent en spam;C3 Délivrabilité;Informationnelle;Moyenne;/blog/delivrabilite-cold-email/ (à créer);P2;;0;à faire
+taux de rebond cold email;C3 Délivrabilité;Informationnelle;Faible;/blog/delivrabilite-cold-email/ (à créer);P3;;0;à faire
+warm up email;C3 Délivrabilité;Informationnelle;Moyenne;/blog/warm-up-email/ (à créer);P1;;0;à faire
+warm up adresse mail;C3 Délivrabilité;Informationnelle;Faible;/blog/warm-up-email/ (à créer);P1;;0;à faire
+warm up nom de domaine;C3 Délivrabilité;Informationnelle;Faible;/blog/warm-up-email/ (à créer);P2;;0;à faire
+chauffer une boîte mail;C3 Délivrabilité;Informationnelle;Faible;/blog/warm-up-email/ (à créer);P2;;0;à faire
+guide cold emailing b2b;C4 Méthode;Informationnelle;Faible;/blog/guide-cold-emailing-b2b-sans-spam-2026/;P1;;0;à faire
+cold email c'est quoi;C4 Méthode;Informationnelle;Moyenne;/blog/guide-cold-emailing-b2b-sans-spam-2026/;P2;;0;à faire
+prospection par mail;C4 Méthode;Informationnelle;Moyenne;/blog/guide-cold-emailing-b2b-sans-spam-2026/;P2;;0;à faire
+exemple cold email b2b;C4 Méthode;Informationnelle;Moyenne;/blog/scripts-cold-emailing-b2b-qui-convertissent/;P1;;0;à faire
+cold emailing b2b exemple;C4 Méthode;Informationnelle;Faible;/blog/scripts-cold-emailing-b2b-qui-convertissent/;P1;;0;à faire
+modèle email de prospection;C4 Méthode;Informationnelle;Moyenne;/blog/scripts-cold-emailing-b2b-qui-convertissent/;P2;;0;à faire
+prospection par mail exemple;C4 Méthode;Informationnelle;Moyenne;/blog/scripts-cold-emailing-b2b-qui-convertissent/;P2;;0;à faire
+séquence cold email;C4 Méthode;Informationnelle;Faible;/blog/sequence-cold-email-relances/ (à créer);P2;;0;à faire
+relance cold email;C4 Méthode;Informationnelle;Faible;/blog/sequence-cold-email-relances/ (à créer);P2;;0;à faire
+objet mail prospection;C4 Méthode;Informationnelle;Moyenne;/blog/objet-email-prospection/ (à créer);P2;;0;à faire
+taux de réponse cold email;C4 Méthode;Informationnelle;Faible;/blog/benchmarks-taux-ouverture-cold-email-2026/;P2;;0;à faire
+taux d'ouverture cold email;C4 Méthode;Informationnelle;Faible;/blog/benchmarks-taux-ouverture-cold-email-2026/;P2;;0;à faire
+icp b2b;C4 Méthode;Informationnelle;Faible;/blog/icp-b2b-methode-client-ideal/;P3;;0;à faire
+cold emailing rgpd;C5 Légal RGPD;Informationnelle;Faible;/blog/cold-emailing-rgpd-legal/ (à créer);P1;;0;à faire
+prospection par mail cnil;C5 Légal RGPD;Informationnelle;Moyenne;/blog/cold-emailing-rgpd-legal/ (à créer);P1;;0;à faire
+prospection email cnil;C5 Légal RGPD;Informationnelle;Faible;/blog/cold-emailing-rgpd-legal/ (à créer);P1;;0;à faire
+cold email légal;C5 Légal RGPD;Informationnelle;Faible;/blog/cold-emailing-rgpd-legal/ (à créer);P1;;0;à faire
+prospection b2b rgpd;C5 Légal RGPD;Informationnelle;Faible;/blog/cold-emailing-rgpd-legal/ (à créer);P2;;0;à faire
+scraping linkedin légal;C5 Légal RGPD;Informationnelle;Faible;/blog/scraping-linkedin-legal-rgpd-b2b/;P3;;0;à faire
+prix agence prospection b2b;C6 Prix & choix;Commerciale;Faible;/blog/prix-agence-prospection-commerciale-b2b/;P1;;0;à faire
+tarif agence cold email;C6 Prix & choix;Commerciale;Faible;/blog/prix-agence-prospection-commerciale-b2b/;P1;;0;à faire
+combien coûte une campagne cold email;C6 Prix & choix;Commerciale;Faible;/blog/prix-agence-prospection-commerciale-b2b/;P1;;0;à faire
+coût d'un lead b2b;C6 Prix & choix;Informationnelle;Faible;/blog/prix-agence-prospection-commerciale-b2b/;P3;;0;à faire
+choisir agence prospection commerciale;C6 Prix & choix;Commerciale;Faible;/blog/choisir-agence-prospection-commerciale-b2b/;P2;;0;à faire
+externaliser prospection commerciale;C6 Prix & choix;Commerciale;Moyenne;/blog/externaliser-prospection-commerciale-b2b/;P2;14.3;6;à faire
+externaliser sa prospection;C6 Prix & choix;Commerciale;Faible;/blog/externaliser-prospection-commerciale-b2b/;P2;2;5;à faire
+agence prospection ou commercial interne;C6 Prix & choix;Commerciale;Faible;/blog/agence-prospection-b2b-ou-commercial-interne/;P3;;0;à faire
+logiciel cold email;C7 Outils;Commerciale;Moyenne;/blog/logiciel-cold-email-comparatif/ (à créer);P2;;0;à faire
+outil cold emailing;C7 Outils;Commerciale;Faible;/blog/logiciel-cold-email-comparatif/ (à créer);P2;;0;à faire
+lemlist alternative;C7 Outils;Commerciale;Faible;/blog/logiciel-cold-email-comparatif/ (à créer);P2;;0;à faire
+emelia avis;C7 Outils;Commerciale;Faible;/blog/logiciel-cold-email-comparatif/ (à créer);P3;;0;à faire
+lemlist vs emelia;C7 Outils;Commerciale;Faible;/blog/logiciel-cold-email-comparatif/ (à créer);P3;;0;à faire
+agence cold email ou logiciel;C7 Outils;Commerciale;Faible;/blog/logiciel-cold-email-comparatif/ (à créer);P3;;0;à faire
+agence de prospection commerciale b2b marseille;C8 Local PACA;Transactionnelle;Moyenne;/agence-lead-generation/marseille/;P1;17.3;445;à faire
+agence de prospection com b2b marseille;C8 Local PACA;Transactionnelle;Moyenne;/agence-lead-generation/marseille/;P1;16.4;817;à faire
+agence de prospection commerciale marseille;C8 Local PACA;Transactionnelle;Moyenne;/agence-lead-generation/marseille/;P1;21.9;380;à faire
+agence prospection marseille;C8 Local PACA;Transactionnelle;Moyenne;/agence-lead-generation/marseille/;P1;16.1;100;à faire
+agence de prospection marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;16.6;32;à faire
+agence cold email marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;;0;à faire
+agence lead generation marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;;0;à faire
+agence leadgen marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;10.1;170;à faire
+agence lead gen marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;11.2;164;à faire
+agence generation leads marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;10.1;55;à faire
+agence génération de leads à marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P1;13.0;42;à faire
+agence growth marseille;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/marseille/;P2;;0;à faire
+agence de prospection commerciale aix-en-provence;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/aix-en-provence/;P2;17.8;282;à faire
+prospection commerciale aix en provence;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/aix-en-provence/;P2;5.8;16;à faire
+agence de prospection com b2b toulon;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/toulon/;P2;18.0;386;à faire
+agence de prospection commerciale b2b toulon;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/toulon/;P2;13.1;264;à faire
+agence de prospection commerciale toulon;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/toulon/;P2;8.9;201;à faire
+agence de prospection com b2b nice;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/nice/;P2;24.6;251;à faire
+agence de prospection commerciale b2b nice;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/nice/;P2;14.9;155;à faire
+agence de prospection commerciale nice;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/nice/;P2;7.6;108;à faire
+agence de prospection nice;C8 Local PACA;Transactionnelle;Faible;/agence-lead-generation/nice/;P2;12.9;29;à faire
+prospection b2b pme paca;C8 Local PACA;Informationnelle;Faible;/blog/strategie-lead-generation-pme-paca/;P3;;0;à faire
+agence de prospection b2b;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P1;34.0;50;à faire
+agence prospection b2b;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P1;5.3;10;à faire
+agence de prospection commerciale b2b;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P1;23.6;8;à faire
+agence de prospection commerciale;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P1;20.2;36;à faire
+agence de prospection;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P2;11.3;44;à faire
+agence lead generation;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P2;8.6;41;à faire
+agence génération de leads b2b;C9 Agence prospection B2B;Transactionnelle;Faible;/agence-lead-generation/;P2;;0;à faire
+agence prise de rendez vous b2b;C9 Agence prospection B2B;Transactionnelle;Moyenne;/agence-lead-generation/;P2;;0;à faire
+génération de leads b2b;C9 Agence prospection B2B;Informationnelle;Moyenne;/blog/generation-leads-b2b-automatisee-pipeline/;P2;24.4;82;à faire
+trouver des clients b2b;C9 Agence prospection B2B;Informationnelle;Moyenne;/blog/trouver-des-clients-b2b-5-methodes/;P3;;0;à faire
+automatiser la prospection;C9 Agence prospection B2B;Informationnelle;Moyenne;/blog/automatiser-prospection-b2b-ia/;P3;;0;à faire
+prospection cabinet de conseil;C10 Verticales ICP;Commerciale;Faible;/prospection-b2b/cabinets-conseil/ (phase 2);P3;;0;à faire
+trouver des clients consultant;C10 Verticales ICP;Informationnelle;Moyenne;/prospection-b2b/cabinets-conseil/ (phase 2);P3;;0;à faire
+prospection esn;C10 Verticales ICP;Commerciale;Faible;/prospection-b2b/esn-agences/ (phase 2);P3;;0;à faire
+prospection cabinet de recrutement;C10 Verticales ICP;Commerciale;Faible;/prospection-b2b/cabinets-recrutement/ (phase 2);P3;;0;à faire
+prospection bureau d'études;C10 Verticales ICP;Commerciale;Faible;/prospection-b2b/industrie-services/ (phase 2);P3;;0;à faire
