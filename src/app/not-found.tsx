@@ -1,51 +1,8 @@
 import Link from "next/link";
 
-// Table de redirection des anciennes URLs (soft redirect sur GitHub Pages)
-// GitHub Pages ne supporte pas _redirects (format Cloudflare) : les anciennes
-// URLs indexées doivent soit renvoyer 404 (après suppression des fichiers
-// statiques shadow), soit être redirigées via cette page.
-const REDIRECTS: Record<string, string> = {
-  "/agence-lead-generation-marseille": "/agence-lead-generation/marseille/",
-  "/agence-lead-generation-marseille/": "/agence-lead-generation/marseille/",
-  "/agence-lead-generation-aix": "/agence-lead-generation/aix-en-provence/",
-  "/agence-lead-generation-aix/": "/agence-lead-generation/aix-en-provence/",
-  "/agence-lead-generation-toulon": "/agence-lead-generation/toulon/",
-  "/agence-lead-generation-toulon/": "/agence-lead-generation/toulon/",
-  "/agence-lead-generation/aix": "/agence-lead-generation/aix-en-provence/",
-  "/agence-lead-generation/aix/": "/agence-lead-generation/aix-en-provence/",
-  "/blog/scraping-b2b-nouvelle-prospection.html": "/blog/3/",
-  "/blog/agence-prospection-b2b-marseille.html": "/agence-lead-generation/marseille/",
-  "/blog/guide-cold-emailing-b2b-2026": "/blog/2/",
-  "/blog/guide-cold-emailing-b2b-2026/": "/blog/2/",
-  "/blog/icp-b2b-methode-client-ideal": "/blog/7/",
-  "/blog/icp-b2b-methode-client-ideal/": "/blog/7/",
-  "/blog/lead-generation-linkedin-b2b-2026-methode-agenda-sans-spammer": "/blog/6/",
-  "/blog/lead-generation-linkedin-b2b-2026-methode-agenda-sans-spammer/": "/blog/6/",
-  "/scraper-b2b": "/services/",
-  "/index.html": "/",
-  "/about.html": "/about/",
-  "/services.html": "/services/",
-  "/contact.html": "/contact/",
-  "/agence-lead-generation.html": "/agence-lead-generation/",
-};
-
-function normalizePath(p: string): string {
-  // trailing slash insensitive pour le matching, on garde l'original
-  let path = p;
-  if (path.length > 1 && path.endsWith("/")) path = path.slice(0, -1);
-  return path;
-}
-
+// Page 404 simple : les anciennes URL sont redirigées en 301 par vercel.json
+// (voir scripts/generer_vercel_json.py), plus de redirection JavaScript.
 export default function NotFound() {
-  if (typeof window !== "undefined") {
-    const path = window.location.pathname;
-    const target = REDIRECTS[path] ?? REDIRECTS[normalizePath(path)];
-    if (target) {
-      window.location.replace(target + window.location.search + window.location.hash);
-      return null;
-    }
-  }
-
   return (
     <div style={{ minHeight: "60vh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", textAlign: "center", padding: "4rem 1rem", fontFamily: "system-ui, sans-serif" }}>
       <div style={{ fontSize: "4rem", fontWeight: 700, marginBottom: "1rem" }}>404</div>
