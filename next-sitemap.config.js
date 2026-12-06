@@ -68,6 +68,11 @@ function lastmodFor(loc) {
 module.exports = {
   siteUrl: 'https://nana-intelligence.fr',
   generateRobotsTxt: true,
+  robotsTxtOptions: {
+    policies: [
+      { userAgent: '*', allow: '/', disallow: ['/api/'] },
+    ],
+  },
   outDir: 'out',
   autoLastmod: false,
   exclude: ['/merci', '/design-system', '/icon.png', '/404', '/rdv-audit-seo', '/dummy'],

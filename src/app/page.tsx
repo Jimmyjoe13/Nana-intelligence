@@ -9,16 +9,68 @@ import { ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
 import Link from "next/link";
 import { FAQSection } from "@/components/sections/FAQSection";
 
+const jsonLdProfessionalService = {
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "@id": "https://nana-intelligence.fr/#professional-service",
+  "name": "Nana Intelligence",
+  "url": "https://nana-intelligence.fr/",
+  "image": "https://nana-intelligence.fr/img/logo-icon.png",
+  "email": "contact@nana-intelligence.fr",
+  "priceRange": "€€",
+  "description": "Agence de prospection commerciale B2B et infrastructure cold emailing à Marseille, intervenant en région PACA et dans toute la France.",
+  "parentOrganization": {
+    "@type": "Organization",
+    "@id": "https://nana-intelligence.fr/#organization",
+    "name": "Nana Intelligence",
+    "url": "https://nana-intelligence.fr/",
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Marseille",
+    "addressRegion": "Provence-Alpes-Côte d'Azur",
+    "addressCountry": "FR",
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 43.2965,
+    "longitude": 5.3698,
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:00",
+    "closes": "18:00",
+  },
+  "areaServed": [
+    { "@type": "Country", "name": "France" },
+    { "@type": "City", "name": "Marseille" },
+    { "@type": "City", "name": "Aix-en-Provence" },
+    { "@type": "City", "name": "Toulon" },
+    { "@type": "City", "name": "Nice" },
+  ],
+  "knowsAbout": [
+    "Cold Emailing B2B",
+    "Infrastructure et délivrabilité cold email",
+    "Prospection commerciale B2B",
+    "Lead Generation B2B",
+    "Scraping B2B",
+    "Automatisation Sales",
+  ],
+};
+
 const jsonLdService = {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Lead Generation B2B",
+  "url": "https://nana-intelligence.fr/",
   "provider": {
     "@type": "Organization",
+    "@id": "https://nana-intelligence.fr/#organization",
     "name": "Nana Intelligence",
-    "url": "https://nana-intelligence.fr"
+    "url": "https://nana-intelligence.fr/",
   },
-  "areaServed": ["France", "Marseille", "Aix-en-Provence", "Toulon"],
+  "areaServed": ["France", "Marseille", "Aix-en-Provence", "Toulon", "Nice"],
   "description": "Service de Lead Generation B2B : Cold Emailing, Scraping LinkedIn/Google Maps et Automatisation Sales pour générer des RDV qualifiés.",
   "serviceType": "Prospection Commerciale B2B",
   "offers": {
@@ -26,9 +78,9 @@ const jsonLdService = {
     "priceSpecification": {
       "@type": "PriceSpecification",
       "priceCurrency": "EUR",
-      "description": "Audit gratuit de 30 minutes"
-    }
-  }
+      "description": "Audit gratuit de 30 minutes",
+    },
+  },
 };
 
 const jsonLdBreadcrumb = {
@@ -39,9 +91,9 @@ const jsonLdBreadcrumb = {
       "@type": "ListItem",
       "position": 1,
       "name": "Accueil",
-      "item": "https://nana-intelligence.fr"
-    }
-  ]
+      "item": "https://nana-intelligence.fr/",
+    },
+  ],
 };
 
 const jsonLdFaq = {
@@ -54,13 +106,19 @@ const jsonLdFaq = {
   })),
 };
 
-const jsonLdSpeakable = {
+const jsonLdWebPageSpeakable = {
   "@context": "https://schema.org",
-  "@type": "Speakable",
+  "@type": "WebPage",
+  "@id": "https://nana-intelligence.fr/#webpage",
+  "url": "https://nana-intelligence.fr/",
   "name": "Agence Lead Generation B2B — synthèse Nana Intelligence",
+  "isPartOf": {
+    "@type": "Organization",
+    "@id": "https://nana-intelligence.fr/#organization",
+  },
   "speakable": {
     "@type": "SpeakableSpecification",
-    "cssSelector": ["h1", "section p"]
+    "cssSelector": ["h1", "section p"],
   },
 };
 
@@ -68,21 +126,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   title: "Agence Lead Generation B2B | +250 RDV/mois | Nana Intelligence",
   description: "Agence lead generation B2B à Marseille : cold emailing, scraping et automatisation sales. +250 RDV qualifiés/mois, réponse 24h. Audit gratuit 30 min.",
-  keywords: [
-    "agence lead generation b2b marseille",
-    "agence prospection commerciale b2b",
-    "prospection b2b france",
-    "cold emailing b2b",
-    "scraping linkedin b2b",
-    "automatisation sales pme",
-    "générer rdv qualifiés b2b",
-    "nana intelligence"
-  ],
 };
 
 export default function Home() {
   return (
     <div className="flex flex-col">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdProfessionalService) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdService) }}
@@ -97,7 +149,7 @@ export default function Home() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdSpeakable) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdWebPageSpeakable) }}
       />
       {/* Hero Section */}
       <section className="bg-cream pt-20 pb-32 border-b-[1.5px] border-ink">

@@ -1,6 +1,6 @@
 # Check-list SEO — nana-intelligence.fr
 
-Mise à jour : 29/11/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher ici quand une tâche passe à « fait ».
+Mise à jour : 06/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher ici quand une tâche passe à « fait ».
 
 ## Fait
 
@@ -23,8 +23,9 @@ Mise à jour : 29/11/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 
 ## À faire — technique (semaines 1 et 2)
 
-- [ ] T01 — Contrôler dans 7 jours que les URL demandées sont indexées (inspection GSC)
-- [ ] T05 — Données structurées `Organization` et `ProfessionalService` (accueil, page Marseille)
+- [ ] T01 — Contrôle J+7 fait le 06/12 (7/9 URLs indexées ✅) ; reste à résoudre l'erreur `sitemap.xml` (`errors: 1`) et demander l'indexation de `/services/` (après déploiement Lot A), `/services/accompagnement-seo/` et `/services/automatisation-sales/`
+- [ ] T05 — Données structurées `Organization` et `ProfessionalService` (accueil, pages villes) — prêt sur branche `fix/seo-lot-a-technique-t05` (en attente validation/fusion Jimmy)
+- [ ] Lot A technique (06/12) — fix `/services/` (`\uXXXX` + contraste), payload `/blog/` (-80 %), menu mobile, retrait SEOJuice, sécurisation `generate_lead`, `robots.txt` — prêt sur branche `fix/seo-lot-a-technique-t05` (en attente validation/fusion Jimmy)
 - [ ] T06 — Audit Lighthouse mobile des 4 pages argent
 - [ ] T07 — Gel des URL et des balises appliqué par toute l'équipe
 - [ ] Rediriger `asmoweb.fr` en 301 vers la page du service (après S02)

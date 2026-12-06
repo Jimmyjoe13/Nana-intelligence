@@ -38,11 +38,12 @@ function getJsonLd(data: typeof serviceDetails[string]) {
     "@type": "Service",
     "name": data.name,
     "description": data.heroSubtitle,
-    "url": `https://nana-intelligence.fr/services/${data.slug}`,
+    "url": `https://nana-intelligence.fr/services/${data.slug}/`,
     "provider": {
       "@type": "Organization",
+      "@id": "https://nana-intelligence.fr/#organization",
       "name": "Nana Intelligence",
-      "url": "https://nana-intelligence.fr",
+      "url": "https://nana-intelligence.fr/",
     },
     "areaServed": ["France", "Marseille", "Aix-en-Provence", "Toulon", "Nice"],
   };
@@ -53,9 +54,9 @@ function getBreadcrumb(data: typeof serviceDetails[string]) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr" },
-      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nana-intelligence.fr/services" },
-      { "@type": "ListItem", "position": 3, "name": data.name, "item": `https://nana-intelligence.fr/services/${data.slug}` },
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr/" },
+      { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://nana-intelligence.fr/services/" },
+      { "@type": "ListItem", "position": 3, "name": data.name, "item": `https://nana-intelligence.fr/services/${data.slug}/` },
     ],
   };
 }
@@ -72,31 +73,6 @@ function getFaqJsonLd(data: typeof serviceDetails[string]) {
   };
 }
 
-function getHowToJsonLd(data: typeof serviceDetails[string]) {
-  const steps = data.features.map((feature, i) => ({
-    "@type": "HowToStep",
-    "position": i + 1,
-    "name": `Étape ${i + 1}`,
-    "text": feature
-  }));
-
-  return {
-    "@context": "https://schema.org",
-    "@type": "HowTo",
-    "name": `Comment fonctionne notre service ${data.name}`,
-    "description": data.heroSubtitle,
-    "totalTime": "P2W",
-    "step": steps,
-    "tool": [
-      { "@type": "HowToTool", "name": "LinkedIn Sales Navigator" },
-      { "@type": "HowToTool", "name": "CRM (HubSpot/Pipedrive)" }
-    ],
-    "supply": [
-      { "@type": "HowToSupply", "name": "Données de prospection B2B" }
-    ]
-  };
-}
-
 export default function ServiceDetailPage({ params }: Props) {
   const data = serviceDetails[params.slug];
   if (!data) notFound();
@@ -106,7 +82,6 @@ export default function ServiceDetailPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getJsonLd(data)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getBreadcrumb(data)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqJsonLd(data)) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getHowToJsonLd(data)) }} />
 
       {/* Hero */}
       <section className="bg-cream pt-20 pb-32 border-b-[1.5px] border-ink">
@@ -117,7 +92,13 @@ export default function ServiceDetailPage({ params }: Props) {
             description={data.heroSubtitle}
             actions={[
               <Link key="cta" href="/contact/">
-                <Button variant="primary" size="lg" icon={<ArrowRight size={20} />}>
+                <Button
+                  variant="primary"
+                  size="lg"
+                  icon={<ArrowRight size={20} />}
+                  trackLabel={`service_hero_${data.slug}`}
+                  sectionId="service_hero"
+                >
                   Audit gratuit
                 </Button>
               </Link>,
@@ -142,7 +123,7 @@ export default function ServiceDetailPage({ params }: Props) {
                 .filter((s) => s.slug !== data.slug)
                 .map((s, i, arr) => (
                   <React.Fragment key={s.slug}>
-                    <Link href={`/services/${s.slug}`} className="text-orange hover:underline">{s.name}</Link>
+                    <Link href={`/services/${s.slug}/`} className="text-orange hover:underline">{s.name}</Link>
                     {i < arr.length - 2 ? ", " : i === arr.length - 2 ? " et " : ""}
                   </React.Fragment>
                 ))}
@@ -173,7 +154,13 @@ export default function ServiceDetailPage({ params }: Props) {
                 ))}
               </div>
               <Link href="/contact/" className="mt-2">
-                <Button variant="ink" className="w-full" icon={<ArrowRight size={16} />}>
+                <Button
+                  variant="ink"
+                  className="w-full"
+                  icon={<ArrowRight size={16} />}
+                  trackLabel={`service_box_${data.slug}`}
+                  sectionId="service_box"
+                >
                   Démarrer mon projet
                 </Button>
               </Link>
@@ -212,7 +199,13 @@ export default function ServiceDetailPage({ params }: Props) {
               Obtenez une analyse gratuite de votre potentiel d&apos;acquisition.
             </p>
             <Link href="/contact/">
-              <Button variant="primary" size="lg" icon={<Sparkles size={20} />}>
+              <Button
+                variant="primary"
+                size="lg"
+                icon={<Sparkles size={20} />}
+                trackLabel={`service_final_${data.slug}`}
+                sectionId="service_final"
+              >
                 Obtenir mon audit gratuit 30 min
               </Button>
             </Link>

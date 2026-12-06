@@ -10,6 +10,17 @@ Ce fichier est la source de vérité pour la coordination SEO entre agents (Code
 - Exclure les URLs numériques héritées `/blog/{id}` du référencement (canoniques vers les nouveaux slugs sémantiques).
 - Garder les pages villes comme hub de conversion avec CTA `generate_lead` actif.
 
+## 2026-12-06 - Audit complet (GSC/GA4 + Screaming Frog) et Lot A technique + T05 (branche `fix/seo-lot-a-technique-t05`, en revue Jimmy)
+
+- **Audit complet archivé :** `reports/Audit-SEO-Complet-2026-12-06.md` (bilan J+7 `T01` : 7/9 URLs désormais indexées dont `/agence-lead-generation/` et `/blog/guide-cold-emailing-b2b-sans-spam-2026/` ; rebond +84 % des impressions 7j ; `sitemap.xml` en erreur `errors: 1` dans GSC à resoumettre).
+- **Correctif `/services/` :** suppression des 36 séquences Unicode brutes (`\u00e9`, `\u2192`, `\u201c`…) affichées en prod dans `src/app/services/page.tsx`, correction des 3 textes invisibles `text-cream/80` sur fond crème en `text-ink-3`, ajout du lien détaillé vers `/services/scraping-b2b/`.
+- **Optimisation payload `/blog/` :** projection de `blogPosts` sans le champ `content` avant passage au Client Component `BlogList` (`src/app/blog/page.tsx`), recherche branchée et suppression de la fausse pagination (`src/components/blog/BlogList.tsx`, tous les 27 articles conservés dans le HTML initial).
+- **Navigation mobile & UX :** ajout d'un menu mobile accessible dans `SiteLayout.tsx`, branchement réel des formulaires Newsletter (footer + sidebar article), bouton Partager fonctionnel (`ShareButton.tsx`), passage au vouvoiement dans `ChatWidget.tsx`, correction du double `<main>` sur `/merci/`.
+- **T05 — Données structurées JSON-LD :** `Organization` propre dans `layout.tsx` (sans faux téléphone `+33600000000`, sans `serviceType` invalide, retrait du `LocalBusiness` global qui créait un doublon sur les pages villes), ajout de `ProfessionalService` (Marseille + zone France) sur `/` et sur les 4 pages villes, correction de `@type: WebPage` pour `Speakable` sur `/`, retrait du `HowTo` erroné sur `/services/[slug]/`, suppression de 7 blocs JSON-LD inline en doublon/invalides dans `src/mocks/blog.ts` (4 `FAQPage` dupliqués, 1 `Speakable` invalide, 1 `HowTo` et 1 `Dataset` pointant vers une 404), trailing slashes ajoutés sur toutes les URLs JSON-LD.
+- **Retrait SEOJuice & hygiène :** suppression du script `suggestions.v1.js`, du pixel et des 82 liens footer dofollow vers `seojuice.com` (validation Jimmy, respect gel `T07`), suppression de `<meta name="keywords">` (dont résidu `jimmy khotsombat` sur `/about/` et duplication *Marseille* sur 35 pages), alignement `public/robots.txt` et `next-sitemap.config.js` (`Disallow: /api/` uniquement), correction des 3 liens externes Instagram `301` dans `src/mocks/blog.ts`.
+- **Tracking conversion :** sécurisation de `generate_lead` via `event_callback` + timeout 450 ms avant redirection `/merci/` (`src/lib/utils.ts`, `ContactForm.tsx`) et ajout de `trackLabel` sur les CTA des pages `/services/[slug]/`.
+- **Gel `T07` respecté :** 0 URL modifiée, 0 `title` et 0 `meta description` modifiés.
+
 ## 2026-11-29 - Migration GitHub Pages -> Vercel (T02, T03, T04)
 
 - Hébergement : projet Vercel `nana-intelligence`, DNS OVH basculé (A racine 76.76.21.21, `www` en CNAME Vercel, 301 vers la racine). Messagerie et sous-domaines du VPS inchangés. Retour arrière : `scripts/bascule_dns_vercel.py --rollback` (+ réactiver GitHub Pages).

@@ -4,10 +4,12 @@ import { blogPosts, type BlogPostSeo } from "@/mocks/blog";
 import { Tag } from "@/components/ui/Tag";
 import { Button } from "@/components/ui/Button";
 import { Box } from "@/components/ui/Box";
-import { ArrowLeft, Clock, Calendar, Share2, Sparkles, ShieldCheck, Users } from "lucide-react";
+import { ArrowLeft, Clock, Calendar, Sparkles, ShieldCheck, Users } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import { EmptyState } from "@/components/ui/EmptyState";
+import { NewsletterForm } from "@/components/newsletter/NewsletterForm";
+import { ShareButton } from "@/components/blog/ShareButton";
 import { toIsoDate } from "@/lib/dates";
 
 const AUTHOR = {
@@ -15,7 +17,12 @@ const AUTHOR = {
   "name": "Juliette Masson",
   "url": "https://www.linkedin.com/in/juliette-masson-ab8783427",
   "sameAs": ["https://www.linkedin.com/in/juliette-masson-ab8783427"],
-  "worksFor": { "@type": "Organization", "name": "Nana Intelligence", "url": "https://nana-intelligence.fr" }
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://nana-intelligence.fr/#organization",
+    "name": "Nana Intelligence",
+    "url": "https://nana-intelligence.fr/",
+  },
 };
 
 interface Props {
@@ -51,8 +58,9 @@ function getArticleJsonLd(post: typeof blogPosts[number], canonicalSlug: string)
     "author": AUTHOR,
     "publisher": {
       "@type": "Organization",
+      "@id": "https://nana-intelligence.fr/#organization",
       "name": "Nana Intelligence",
-      "url": "https://nana-intelligence.fr",
+      "url": "https://nana-intelligence.fr/",
       "logo": {
         "@type": "ImageObject",
         "url": "https://nana-intelligence.fr/img/logo-icon.png"
@@ -105,10 +113,11 @@ function getFAQJsonLd(post: typeof blogPosts[number]) {
   };
 }
 
-function getSpeakableJsonLd(post: typeof blogPosts[number]) {
+function getSpeakableJsonLd(post: typeof blogPosts[number], canonicalSlug: string) {
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
+    "url": `https://nana-intelligence.fr/blog/${canonicalSlug}/`,
     "name": post.title,
     "speakable": {
       "@type": "SpeakableSpecification",
@@ -177,14 +186,14 @@ export default function BlogPostPage({ params }: Props) {
       )}
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(getSpeakableJsonLd(post)) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getSpeakableJsonLd(post, canonicalSlug)) }}
       />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org", "@type": "BreadcrumbList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr" },
+            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr/" },
             { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nana-intelligence.fr/blog/" },
             { "@type": "ListItem", "position": 3, "name": post.title, "item": `https://nana-intelligence.fr/blog/${canonicalSlug}/` }
           ]
@@ -292,30 +301,23 @@ export default function BlogPostPage({ params }: Props) {
                </Box>
                <div className="flex items-center gap-4">
                   <span className="font-mono text-[11px] text-ink-3 uppercase font-bold">Partager :</span>
-                  <button className="h-10 w-10 border border-ink/20 flex items-center justify-center hover:border-orange hover:text-orange transition-colors"><Share2 size={16} /></button>
+                  <ShareButton title={post.title} />
                </div>
             </div>
           </div>
 
           {/* Sidebar */}
           <aside className="lg:col-span-4 flex flex-col gap-10">
-            <Box variant="default" className="p-10 flex flex-col gap-8 sticky top-32 bg-cream">
-               <div className="flex flex-col gap-2">
-                  <span className="font-mono text-[11px] text-orange uppercase font-bold tracking-widest">Newsletter</span>
-                  <h3 className="font-display text-[24px] leading-tight">Recevez nos <span className="italic">deep-dives</span>.</h3>
-               </div>
-               <p className="text-sm text-ink-3 leading-relaxed">
+            <div className="flex flex-col gap-6 sticky top-32">
+              <div className="flex flex-col gap-2 px-1">
+                <span className="font-mono text-[11px] text-orange uppercase font-bold tracking-widest">Newsletter</span>
+                <h3 className="font-display text-[24px] leading-tight">Recevez nos <span className="italic">deep-dives</span>.</h3>
+                <p className="text-sm text-ink-3 leading-relaxed">
                   Chaque semaine, une analyse technique pour optimiser votre machine de vente.
-               </p>
-               <div className="flex flex-col gap-4">
-                  <input 
-                    type="email" 
-                    placeholder="VOTRE@EMAIL.COM" 
-                    className="w-full bg-cream-2 border-[1.5px] border-ink px-4 py-3 font-mono text-[11px] focus:outline-none focus:border-orange transition-colors"
-                  />
-                  <Button variant="ink" className="w-full">S&apos;abonner</Button>
-               </div>
-            </Box>
+                </p>
+              </div>
+              <NewsletterForm />
+            </div>
 
             <div className="flex flex-col gap-6 p-2">
                <span className="font-mono text-[11px] text-ink-3 uppercase font-bold border-b border-cream-3 pb-2">Articles récents</span>

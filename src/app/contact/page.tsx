@@ -12,38 +12,32 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact/" },
   title: "Audit Gratuit Prospection B2B | Contact Nana Intelligence",
   description: "Réservez un audit gratuit de 30 min à Marseille : on analyse votre prospection B2B et vous montre comment générer des RDV qualifiés. Réponse sous 24 h.",
-  keywords: [
-    "contact agence lead generation b2b",
-    "audit gratuit prospection b2b marseille",
-    "agence lead generation marseille contact",
-    "devis cold emailing b2b",
-    "consultant prospection commerciale paca",
-    "prise de rendez-vous prospection b2b",
-  ],
 };
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact \u2014 Nana Intelligence",
+  "url": "https://nana-intelligence.fr/contact/",
+  "name": "Contact — Nana Intelligence",
   "description": "Contactez Nana Intelligence pour un audit gratuit de 30 minutes. Agence de Lead Generation B2B à Marseille.",
   "mainEntity": {
     "@type": "Organization",
+    "@id": "https://nana-intelligence.fr/#organization",
     "name": "Nana Intelligence",
-    "url": "https://nana-intelligence.fr",
+    "url": "https://nana-intelligence.fr/",
     "contactPoint": {
       "@type": "ContactPoint",
       "email": "contact@nana-intelligence.fr",
       "contactType": "sales",
       "areaServed": ["FR"],
-      "availableLanguage": ["French"]
+      "availableLanguage": ["French"],
     },
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Marseille",
-      "addressCountry": "FR"
-    }
-  }
+      "addressCountry": "FR",
+    },
+  },
 };
 
 export default function ContactPage() {

@@ -12,14 +12,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/blog/" },
   title: "Blog prospection B2B : guides cold email et scraping | Nana",
   description: "Guides et analyses sur le cold emailing, le scraping B2B et l'automatisation sales. Stratégies éprouvées pour générer des RDV qualifiés. Audit gratuit.",
-  keywords: [
-    "blog lead generation b2b",
-    "guide cold emailing",
-    "scraping linkedin google maps",
-    "automatisation sales",
-    "conseils prospection b2b",
-    "générer rdv qualifiés b2b"
-  ],
 };
 
 
@@ -45,13 +37,26 @@ function getBlogBreadcrumb() {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr" },
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr/" },
       { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://nana-intelligence.fr/blog/" }
     ]
   };
 }
 
 export default function BlogPage() {
+  // Projeter uniquement les métadonnées nécessaires à la liste pour éviter de
+  // sérialiser les ~260 Ko de HTML complet des 27 articles dans le payload RSC.
+  const blogSummaries = blogPosts.map(({ id, slug, title, excerpt, category, date, readTime, image }) => ({
+    id,
+    slug,
+    title,
+    excerpt,
+    category,
+    date,
+    readTime,
+    image,
+  }));
+
   return (
     <div className="flex flex-col">
       <script
@@ -81,7 +86,7 @@ export default function BlogPage() {
         </div>
       </section>
 
-      <BlogList posts={blogPosts} categories={blogCategories} />
+      <BlogList posts={blogSummaries} categories={blogCategories} />
 
       {/* Internal linking — services & agence */}
       <section className="bg-cream border-b-[1.5px] border-ink py-16">
