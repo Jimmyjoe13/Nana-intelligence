@@ -20,12 +20,13 @@ Mise à jour : 06/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 - [x] Page « À propos » : nom corrigé (Jimmy Gay)
 - [x] Formulaire de contact : notification Telegram réparée (plantait sur certains caractères) et chaque envoi inscrit au CRM
       (contact + téléphone + message, via Sam) — conversions du site enfin traçables
+- [x] Audit SEO complet J+7 (GSC/GA4 + 32 exports Screaming Frog) archivé dans `reports/Audit-SEO-Complet-2026-12-06.md`
+- [x] T05 — Données structurées `Organization` et `ProfessionalService` (accueil + 4 pages villes), suppression des faux téléphones, du double `LocalBusiness`, du `HowTo` erroné et de 7 blocs JSON-LD inline doublons/invalides (PR #105, 06/12)
+- [x] Lot A technique (PR #105, 06/12) — fix `/services/` (36 `\uXXXX` + contraste), payload `/blog/` (-71,5 %), menu mobile, retrait SEOJuice (82 liens footer + script/pixel), sécurisation `generate_lead`, formulaires Newsletter, vouvoiement `ChatWidget`, alignement `robots.txt`
 
 ## À faire — technique (semaines 1 et 2)
 
-- [ ] T01 — Contrôle J+7 fait le 06/12 (7/9 URLs indexées ✅) ; reste à résoudre l'erreur `sitemap.xml` (`errors: 1`) et demander l'indexation de `/services/` (après déploiement Lot A), `/services/accompagnement-seo/` et `/services/automatisation-sales/`
-- [ ] T05 — Données structurées `Organization` et `ProfessionalService` (accueil, pages villes) — prêt sur branche `fix/seo-lot-a-technique-t05` (en attente validation/fusion Jimmy)
-- [ ] Lot A technique (06/12) — fix `/services/` (`\uXXXX` + contraste), payload `/blog/` (-80 %), menu mobile, retrait SEOJuice, sécurisation `generate_lead`, `robots.txt` — prêt sur branche `fix/seo-lot-a-technique-t05` (en attente validation/fusion Jimmy)
+- [ ] T01 — Contrôle J+7 fait le 06/12 (7/9 URLs indexées ✅) ; reste à résoudre l'erreur `sitemap.xml` (`errors: 1`) et demander l'indexation de `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`
 - [ ] T06 — Audit Lighthouse mobile des 4 pages argent
 - [ ] T07 — Gel des URL et des balises appliqué par toute l'équipe
 - [ ] Rediriger `asmoweb.fr` en 301 vers la page du service (après S02)

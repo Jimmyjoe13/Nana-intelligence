@@ -10,7 +10,7 @@ Ce fichier est la source de vérité pour la coordination SEO entre agents (Code
 - Exclure les URLs numériques héritées `/blog/{id}` du référencement (canoniques vers les nouveaux slugs sémantiques).
 - Garder les pages villes comme hub de conversion avec CTA `generate_lead` actif.
 
-## 2026-12-06 - Audit complet (GSC/GA4 + Screaming Frog) et Lot A technique + T05 (branche `fix/seo-lot-a-technique-t05`, en revue Jimmy)
+## 2026-12-06 - Audit complet (GSC/GA4 + Screaming Frog) et Lot A technique + T05 (PR #105 déployée en production)
 
 - **Audit complet archivé :** `reports/Audit-SEO-Complet-2026-12-06.md` (bilan J+7 `T01` : 7/9 URLs désormais indexées dont `/agence-lead-generation/` et `/blog/guide-cold-emailing-b2b-sans-spam-2026/` ; rebond +84 % des impressions 7j ; `sitemap.xml` en erreur `errors: 1` dans GSC à resoumettre).
 - **Correctif `/services/` :** suppression des 36 séquences Unicode brutes (`\u00e9`, `\u2192`, `\u201c`…) affichées en prod dans `src/app/services/page.tsx`, correction des 3 textes invisibles `text-cream/80` sur fond crème en `text-ink-3`, ajout du lien détaillé vers `/services/scraping-b2b/`.
