@@ -23,18 +23,19 @@ Mise à jour : 06/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 - [x] Audit SEO complet J+7 (GSC/GA4 + 32 exports Screaming Frog) archivé dans `reports/Audit-SEO-Complet-2026-12-06.md`
 - [x] T05 — Données structurées `Organization` et `ProfessionalService` (accueil + 4 pages villes), suppression des faux téléphones, du double `LocalBusiness`, du `HowTo` erroné et de 7 blocs JSON-LD inline doublons/invalides (PR #105, 06/12)
 - [x] Lot A technique (PR #105, 06/12) — fix `/services/` (36 `\uXXXX` + contraste), payload `/blog/` (-71,5 %), menu mobile, retrait SEOJuice (82 liens footer + script/pixel), sécurisation `generate_lead`, formulaires Newsletter, vouvoiement `ChatWidget`, alignement `robots.txt`
+- [x] T01 — Contrôle J+7 (7/9 URLs indexées), sitemap GSC réparé (0 erreur, 41 URLs téléchargées le 06/12) et demandes d'indexation faites par Jimmy pour `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`
 
 ## À faire — technique (semaines 1 et 2)
 
-- [ ] T01 — Contrôle J+7 fait le 06/12 (7/9 URLs indexées ✅) ; reste à résoudre l'erreur `sitemap.xml` (`errors: 1`) et demander l'indexation de `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`
 - [ ] T06 — Audit Lighthouse mobile des 4 pages argent
 - [ ] T07 — Gel des URL et des balises appliqué par toute l'équipe
-- [ ] Rediriger `asmoweb.fr` en 301 vers la page du service (après S02)
+- [ ] Rediriger `asmoweb.fr` en 301 vers `/services/setup-cold-email/` (dès fusion S02 en prod)
 
 ## À faire — pages argent (semaines 2 à 4)
 
-- [ ] S01 — Réécrire `/services/cold-emailing-b2b/` en « Agence cold emailing B2B » (service Asmoweb)
-- [ ] S02 — Créer `/services/setup-cold-email/` « Setup et infrastructure cold email »
+- [ ] S01 — Réécrire `/services/cold-emailing-b2b/` en « Agence cold emailing B2B » (service Asmoweb) — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
+- [ ] S02 — Créer `/services/setup-cold-email/` « Setup et infrastructure cold email » — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
+- [ ] Maillage cocons blog + `public/llms.txt` — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
 - [ ] S03 — Renforcer `/agence-lead-generation/marseille/` (angle cold email, preuves, FAQ)
 - [ ] S04 — Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux villes
 

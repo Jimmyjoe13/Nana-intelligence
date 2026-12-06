@@ -1,18 +1,44 @@
 # Nana Intelligence
 
-Nana Intelligence est une agence de prospection B2B spécialisée dans la Lead Generation, le Cold Emailing et le Scraping B2B. Nous combinons l'ingénierie commerciale et la data pour construire des machines d'acquisition automatisées.
+> Nana Intelligence est une agence française spécialisée en prospection commerciale B2B et infrastructure cold emailing, basée à Marseille et intervenant dans toute la France. Fondée par Jimmy Gay, l'agence opère **Asmoweb**, son service acquisition B2B clé en main pour PME et ETI à panier élevé (cabinets de conseil, ESN et agences, cabinets de recrutement, industrie et services B2B).
 
-## Services Principaux
-- Scraping B2B (Extraction de données Google Maps et LinkedIn)
-- Enrichissement d'emails professionnels (vérifiés SMTP)
-- Cold Emailing automatisé
-- Lead Generation B2B
+## Positionnement & Service Asmoweb
 
-## Outil Spider B2B
-Notre logiciel en ligne "Spider" permet de scraper Google Maps et LinkedIn, puis d'enrichir les profils extraits avec des adresses emails professionnelles vérifiées. Le modèle économique est basé sur la performance (Pay-As-You-Go), sans abonnement.
-Accès: https://spider.nana-intelligence.fr
+Nana Intelligence conçoit et opère des systèmes d'acquisition sortante durables centrés sur le **cold email bien installé** : domaines secondaires isolés, boîtes d'envoi dédiées, authentification DNS complète (SPF, DKIM, DMARC), warm-up progressif, extraction et vérification SMTP des contacts B2B, copywriting de conversion, conformité RGPD/CNIL B2B et prise de rendez-vous qualifiés.
 
-## Coordonnées
-- Agence principale : Marseille, France
-- Site web : https://nana-intelligence.fr
+## Pages piliers & Services
+
+- [Agence Cold Emailing B2B (service Asmoweb)](https://nana-intelligence.fr/services/cold-emailing-b2b/) : accompagnement clé en main de bout en bout (infrastructure, ciblage ICP, séquences multi-relances, gestion des réponses et rendez-vous).
+- [Setup et Infrastructure Cold Email](https://nana-intelligence.fr/services/setup-cold-email/) : mise en place propriétaire d'une infrastructure cold email complète (domaines secondaires, boîtes, SPF/DKIM/DMARC, warm-up, connexion Emelia / Lemlist).
+- [Scraping & Enrichissement B2B](https://nana-intelligence.fr/services/scraping-b2b/) : extraction ciblée LinkedIn et Google Maps, enrichissement et validation SMTP anti-bounce.
+- [Automatisation Sales](https://nana-intelligence.fr/services/automatisation-sales/) : connexion CRM (HubSpot, Pipedrive, Salesforce), workflows n8n / Make et nurturing automatisé.
+- [Accompagnement SEO B2B](https://nana-intelligence.fr/services/accompagnement-seo/) : audit technique, cocon sémantique et acquisition organique B2B.
+- [Vue d'ensemble des services](https://nana-intelligence.fr/services/)
+
+## Implantation locale (Marseille, PACA & France)
+
+- [Agence de prospection B2B — Réseau national & PACA](https://nana-intelligence.fr/agence-lead-generation/)
+- [Agence de prospection commerciale B2B à Marseille](https://nana-intelligence.fr/agence-lead-generation/marseille/)
+- [Agence de prospection commerciale B2B à Aix-en-Provence](https://nana-intelligence.fr/agence-lead-generation/aix-en-provence/)
+- [Agence de prospection commerciale B2B à Toulon](https://nana-intelligence.fr/agence-lead-generation/toulon/)
+- [Agence de prospection commerciale B2B à Nice & Sophia Antipolis](https://nana-intelligence.fr/agence-lead-generation/nice/)
+
+## Guides de référence B2B
+
+- [Guide complet du cold emailing B2B sans finir en spam](https://nana-intelligence.fr/blog/guide-cold-emailing-b2b-sans-spam-2026/)
+- [Scripts et modèles de cold emailing B2B qui convertissent](https://nana-intelligence.fr/blog/scripts-cold-emailing-b2b-qui-convertissent/)
+- [Benchmarks : taux d'ouverture et de réponse en cold email](https://nana-intelligence.fr/blog/benchmarks-taux-ouverture-cold-email-2026/)
+- [Prix d'une agence de prospection commerciale B2B](https://nana-intelligence.fr/blog/prix-agence-prospection-commerciale-b2b/)
+- [Comment choisir son agence de prospection commerciale B2B](https://nana-intelligence.fr/blog/choisir-agence-prospection-commerciale-b2b/)
+- [Externaliser sa prospection commerciale B2B](https://nana-intelligence.fr/blog/externaliser-prospection-commerciale-b2b/)
+- [Agence de prospection B2B ou commercial interne](https://nana-intelligence.fr/blog/agence-prospection-b2b-ou-commercial-interne/)
+- [Scraping LinkedIn légal et RGPD en B2B](https://nana-intelligence.fr/blog/scraping-linkedin-legal-rgpd-b2b/)
+
+## À propos & Contact
+
+- Fondateur : Jimmy Gay — [À propos de Nana Intelligence](https://nana-intelligence.fr/about/)
+- Localisation : Marseille, Provence-Alpes-Côte d'Azur, France
+- Site web : https://nana-intelligence.fr/
+- Audit stratégique gratuit (30 min) : https://nana-intelligence.fr/contact/
 - Email : contact@nana-intelligence.fr
+- LinkedIn : https://www.linkedin.com/company/nana-intelligence/

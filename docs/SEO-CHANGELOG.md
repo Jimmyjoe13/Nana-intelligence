@@ -10,6 +10,15 @@ Ce fichier est la source de vérité pour la coordination SEO entre agents (Code
 - Exclure les URLs numériques héritées `/blog/{id}` du référencement (canoniques vers les nouveaux slugs sémantiques).
 - Garder les pages villes comme hub de conversion avec CTA `generate_lead` actif.
 
+## 2026-12-06 - Lot B1 : S01, S02, cocons blog et llms.txt (branche `feat/seo-lot-b-s01-s02-cocons-llms`, en revue Jimmy)
+
+- **T01 (contrôle sitemap GSC) :** `https://nana-intelligence.fr/sitemap.xml` téléchargé sans erreur par Google le 06/12 (`isPending: False`, `errors: 0`, `warnings: 0`, 41 URLs) et demandes d'indexation effectuées par Jimmy pour `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`.
+- **S01 — `/services/cold-emailing-b2b/` (Cluster C1, Pilier A) :** réécriture complète en « Agence Cold Emailing B2B » intégrant Asmoweb (hors `<title>`), bloc « En bref » citable GEO/AISO, 4 sections avec vrais `<h2>` PAA (dont les 4 piliers), FAQ 6 questions, maillage vers `S02` et 6 satellites/guides, `title` 56 car. / `meta` 147 car., JSON-LD `Service` + `BreadcrumbList` + `FAQPage` + `WebPage/Speakable`.
+- **S02 — `/services/setup-cold-email/` (Cluster C2, nouvelle page argent) :** création complète de « Setup et Infrastructure Cold Email » (domaines secondaires, boîtes d'envoi, DNS SPF/DKIM/DMARC, warm-up, Emelia/Lemlist, propriété 100 % client, service Asmoweb hors `<title>`), `title` 52 car. / `meta` 152 car., 4 sections `<h2>` PAA, FAQ 6 questions, maillage retour vers `S01` (`agence cold emailing B2B`) et satellites. Sitemap porté à 42 URLs.
+- **Structure H2 des autres services :** ajout d'un `<h2>Notre approche {service}</h2>` par défaut dans `src/app/services/[slug]/page.tsx` pour supprimer le doublon `H2-1 = "Questions fréquentes."` sans modifier les titles/metas des autres pages.
+- **Refonte maillage en cocons :** remplacement de la sidebar à 26 liens plats de `src/app/blog/[slug]/page.tsx` par 5 guides liés du même cluster (zéro lien vers les 8 articles IA/RPA depuis les articles business ; les 8 articles IA poussent désormais les guides piliers Cold Email & Agence) + bloc « Pages clés » poussant `S01`, `S02`, `/agence-lead-generation/` et `/agence-lead-generation/marseille/`. Ajout de `S02` dans le footer (`SiteLayout.tsx`), `/services/`, `/blog/`, `/about/`, `/contact/` et les 4 pages villes. Remplacement du lien vers l'article IA sur les pages villes par le guide Cold Emailing.
+- **GEO / AISO (`public/llms.txt`) :** réécriture complète alignée sur Nana Intelligence + service Asmoweb, pages piliers (`S01`, `S02`), pages villes PACA et 8 guides de référence ; retrait du lien cassé SSL `spider.nana-intelligence.fr`.
+
 ## 2026-12-06 - Audit complet (GSC/GA4 + Screaming Frog) et Lot A technique + T05 (PR #105 déployée en production)
 
 - **Audit complet archivé :** `reports/Audit-SEO-Complet-2026-12-06.md` (bilan J+7 `T01` : 7/9 URLs désormais indexées dont `/agence-lead-generation/` et `/blog/guide-cold-emailing-b2b-sans-spam-2026/` ; rebond +84 % des impressions 7j ; `sitemap.xml` en erreur `errors: 1` dans GSC à resoumettre).

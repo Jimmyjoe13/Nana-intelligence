@@ -12,7 +12,8 @@ import Link from "next/link";
 // Mappe les blocs du hub vers leurs landing pages dédiées (maillage interne / SEO)
 const serviceLinks: Record<string, { href: string; label: string }[]> = {
   "cold-email": [
-    { href: "/services/cold-emailing-b2b/", label: "Cold Emailing B2B" },
+    { href: "/services/cold-emailing-b2b/", label: "Agence Cold Emailing B2B" },
+    { href: "/services/setup-cold-email/", label: "Setup & Infrastructure Cold Email" },
     { href: "/services/scraping-b2b/", label: "Scraping & Enrichissement B2B" },
   ],
   "automation": [
@@ -24,7 +25,8 @@ const serviceLinks: Record<string, { href: string; label: string }[]> = {
 };
 
 const detailedServicePages = [
-  { href: "/services/cold-emailing-b2b/", label: "Cold Emailing B2B" },
+  { href: "/services/cold-emailing-b2b/", label: "Agence Cold Emailing B2B" },
+  { href: "/services/setup-cold-email/", label: "Setup Cold Email" },
   { href: "/services/scraping-b2b/", label: "Scraping & Enrichissement B2B" },
   { href: "/services/automatisation-sales/", label: "Automatisation Sales" },
   { href: "/services/accompagnement-seo/", label: "Accompagnement SEO" },
@@ -58,6 +60,15 @@ const jsonLd = {
           "name": "Cold Emailing B2B",
           "url": "https://nana-intelligence.fr/services/cold-emailing-b2b/",
           "description": "Séquences de cold email personnalisées avec setup technique complet (SPF, DKIM, warm-up) pour maximiser la délivrabilité.",
+        },
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Setup & Infrastructure Cold Email",
+          "url": "https://nana-intelligence.fr/services/setup-cold-email/",
+          "description": "Mise en place clé en main de domaines secondaires, boîtes d'envoi, DNS SPF/DKIM/DMARC, warm-up et connexion séquenceur.",
         },
       },
       {
