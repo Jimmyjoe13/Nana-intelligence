@@ -30,23 +30,23 @@ const HOOK_DELAY_MS = 5000;
 const INACTIVITY_DELAY_MS = 20000;
 
 const ERROR_MESSAGE =
-  "Une erreur est survenue. Réessaie ou écris-nous à contact@nana-intelligence.fr";
+  "Une erreur est survenue. Veuillez réessayer ou nous écrire à contact@nana-intelligence.fr";
 const TIMEOUT_MESSAGE =
-  "Charles met plus de temps que prévu, réessaie ou écris-nous à contact@nana-intelligence.fr";
+  "Charles met plus de temps que prévu. Veuillez réessayer ou nous écrire à contact@nana-intelligence.fr";
 const INACTIVITY_MESSAGE =
-  "Toujours là ? Je suis Charles, je peux répondre à tes questions si besoin.";
+  "Toujours là ? Je suis Charles, je peux répondre à vos questions si besoin.";
 const EXIT_INTENT_MESSAGE =
   "Avant de partir : une question, un besoin ? Je suis là pour y répondre.";
 const DEFAULT_HOOK_MESSAGE =
-  "Bonjour, je suis Charles 👋 Pose-moi une question sur Nana Intelligence.";
+  "Bonjour, je suis Charles 👋 Posez-moi une question sur Nana Intelligence.";
 
 // Accroches contextuelles par page (préécrites en dur, zéro appel réseau).
 const HOOK_MESSAGES: Record<string, string> = {
-  "/": "Salut, je suis Charles 👋 Une question sur la génération de leads B2B ?",
+  "/": "Bonjour, je suis Charles 👋 Une question sur la génération de leads B2B ?",
   "/contact": "Une question avant de remplir le formulaire ?",
-  "/services": "Je peux t'aider à choisir le service le plus adapté à ton besoin.",
+  "/services": "Je peux vous aider à choisir le service le plus adapté à votre besoin.",
   "/agence-lead-generation":
-    "Tu veux en savoir plus sur notre méthode de prospection B2B ? Je réponds à tes questions.",
+    "Vous souhaitez en savoir plus sur notre méthode de prospection B2B ? Je réponds à vos questions.",
   "/about": "Une question sur l'équipe ou notre façon de travailler ?",
   "/blog": "Une question sur cet article ou sur nos services ?",
 };
@@ -397,7 +397,7 @@ export function ChatWidget() {
           {leadOpen ? (
             <div className="flex-1 overflow-y-auto px-4 py-4">
               <p className="mb-4 font-mono text-[12px] leading-relaxed text-ink-2">
-                Laisse-nous ton email et on revient vers toi rapidement.
+                Laissez-nous votre email et nous revenons vers vous rapidement.
               </p>
               <form onSubmit={handleLeadSubmit} className="flex flex-col gap-4">
                 <Field label="Prénom (optionnel)" name="name" placeholder="ex: Jean" />
@@ -439,7 +439,7 @@ export function ChatWidget() {
               >
                 {messages.length === 0 && (
                   <p className="font-mono text-[12px] text-ink-3">
-                    Pose ta question, Charles te répond.
+                    Posez votre question, Charles vous répond.
                   </p>
                 )}
                 {messages.map((m) => (
@@ -475,8 +475,8 @@ export function ChatWidget() {
                   value={input}
                   onChange={(e) => setInput(e.target.value)}
                   disabled={isWaitingReply}
-                  placeholder="Écris ton message…"
-                  aria-label="Ton message pour Charles"
+                  placeholder="Écrivez votre message…"
+                  aria-label="Votre message pour Charles"
                   className="flex-1 border-[1.5px] border-ink bg-cream-2 px-3 py-2 font-mono text-[13px] text-ink placeholder:text-ink-4 focus:border-orange focus:outline-none disabled:opacity-50"
                 />
                 <Button

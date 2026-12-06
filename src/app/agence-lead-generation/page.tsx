@@ -12,18 +12,6 @@ export const metadata: Metadata = {
   alternates: { canonical: "/agence-lead-generation/" },
   title: "Agence prospection B2B : 3 RDV qualifiés en 30 jours | Nana",
   description: "Agence de prospection B2B : cold emailing, scraping et automatisation sales. Premiers RDV qualifiés en 15 jours, partout en France. Audit 30 min offert.",
-  keywords: [
-    "agence de prospection b2b",
-    "agence prospection commerciale b2b",
-    "agence lead generation b2b",
-    "agence prospection commerciale b2b marseille",
-    "agence prospection commerciale b2b aix en provence",
-    "agence prospection commerciale b2b toulon",
-    "agence prospection commerciale b2b nice",
-    "lead generation region paca",
-    "prospection commerciale b2b sud france",
-    "agence cold emailing paca"
-  ],
 };
 
 const jsonLd = {
@@ -35,27 +23,36 @@ const jsonLd = {
       "@type": "ListItem",
       "position": 1,
       "name": "Agence Prospection B2B Marseille",
-      "url": "https://nana-intelligence.fr/agence-lead-generation/marseille"
+      "url": "https://nana-intelligence.fr/agence-lead-generation/marseille/",
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "Agence Lead Generation Aix-en-Provence",
-      "url": "https://nana-intelligence.fr/agence-lead-generation/aix-en-provence"
+      "url": "https://nana-intelligence.fr/agence-lead-generation/aix-en-provence/",
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Agence Prospection B2B Toulon",
-      "url": "https://nana-intelligence.fr/agence-lead-generation/toulon"
+      "url": "https://nana-intelligence.fr/agence-lead-generation/toulon/",
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "Agence Prospection B2B Nice",
-      "url": "https://nana-intelligence.fr/agence-lead-generation/nice"
-    }
-  ]
+      "url": "https://nana-intelligence.fr/agence-lead-generation/nice/",
+    },
+  ],
+};
+
+const jsonLdBreadcrumb = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr/" },
+    { "@type": "ListItem", "position": 2, "name": "Agences", "item": "https://nana-intelligence.fr/agence-lead-generation/" },
+  ],
 };
 
 export default function AgencyPage() {
@@ -64,6 +61,10 @@ export default function AgencyPage() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
       {/* Header Section */}
       <section className="bg-cream pt-20 pb-32 border-b-[1.5px] border-ink">
@@ -113,7 +114,7 @@ export default function AgencyPage() {
                 <p className="text-ink-2 text-sm leading-relaxed line-clamp-3">
                   {agency.heroSubtitle}
                 </p>
-                <Link href={`/agence-lead-generation/${agency.slug}`} className="mt-auto">
+                <Link href={`/agence-lead-generation/${agency.slug}/`} className="mt-auto">
                   <Button variant="ink" className="w-full" icon={<ArrowRight size={16} />} trackLabel={`agence_card_${agency.slug}`} sectionId="agence_cities">Générer des leads à {agency.cityName}</Button>
                 </Link>
               </Box>

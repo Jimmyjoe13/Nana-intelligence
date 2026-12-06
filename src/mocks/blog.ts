@@ -293,7 +293,7 @@ export const blogPosts = [
   </a>
 </p>
 
-<p><em>Ou envoyez un DM à <a href="https://instagram.com/jimmy_growth13" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
+<p><em>Ou envoyez un DM à <a href="https://www.instagram.com/jimmy_growth13/" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
 
 <hr style="margin:3rem 0;border:none;border-top:1px solid #e0e0e0;"/>
 
@@ -393,7 +393,7 @@ export const blogPosts = [
   </a>
 </p>
 
-<p><em>Ou envoyez un DM à <a href="https://instagram.com/jimmy_growth13" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
+<p><em>Ou envoyez un DM à <a href="https://www.instagram.com/jimmy_growth13/" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
 
 <hr style="margin:3rem 0;border:none;border-top:1px solid #e0e0e0;"/>
 
@@ -487,7 +487,7 @@ export const blogPosts = [
   </a>
 </p>
 
-<p><em>Ou envoyez un DM à <a href="https://instagram.com/jimmy_growth13" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
+<p><em>Ou envoyez un DM à <a href="https://www.instagram.com/jimmy_growth13/" target="_blank" rel="noopener">@jimmy_growth13</a> — on répond vite, et sans bullshit corporate.</em></p>
 
 <hr style="margin:3rem 0;border:none;border-top:1px solid #e0e0e0;"/>
 
@@ -1593,51 +1593,6 @@ export const blogPosts = [
 
 <h2>Conclusion</h2>
 <p>Le scraping LinkedIn legale en B2B en 2026 n'est ni un mythe ni un terrain sans risque : c'est une discipline. Bien outille (Evaboot, Apollo, Manuela, Phantombuster), bien cadree RGPD, et bien exploitee via le cold emailing, il devient une machine a rendez-vous qualifies. Chez Nana Intelligence, nous batissons ces bases documentees pour les PME de PACA. <a href="/contact/">Contactez Nana Intelligence</a> pour un audit gratuit de votre prospection et repartez avec une strategie legale et rentable.</p>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Le scraping LinkedIn est-il interdit par la loi francaise ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, la loi francaise n'interdit pas en soi le scraping de donnees professionnelles publiques, mais le RGPD l'encadre strictement. L'interdiction figure dans les CGU de LinkedIn, pas dans le Code civil."}},
-    {"@type": "Question", "name": "Quelle difference entre donnees publiques et donnees sensibles ?", "acceptedAnswer": {"@type": "Answer", "text": "Les donnees publiques (nom, fonction, employeur) sont accessibles sans connexion et traitables pour la prospection B2B. Les donnees sensibles (sante, origine, opinions) sont interdites de traitement sans consentement explicite."}},
-    {"@type": "Question", "name": "Faut-il demander le consentement avant de scraper ?", "acceptedAnswer": {"@type": "Answer", "text": "Pour la prospection B2B sur donnees professionnelles, l'interet legitime suffit generalement. En revanche, vous devez informer la personne et lui offrir un droit d'opposition facile."}},
-    {"@type": "Question", "name": "Quel est le meilleur outil gratuit en 2026 ?", "acceptedAnswer": {"@type": "Answer", "text": "Apollo propose une offre gratuite limitee en volume, ideale pour tester. Pour un usage regulier et conforme, Evaboot ou Manuela sont plus securisees mais payants."}},
-    {"@type": "Question", "name": "Le scraping peut-il remplacer une agence de prospection ?", "acceptedAnswer": {"@type": "Answer", "text": "Le scraping produit une liste, pas des rendez-vous. C'est l'exploitation (emails, relances, qualification) qui convertit. Une agence combine les deux et gere la conformite."}}
-  ]
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "HowTo",
-  "name": "Comment faire du scraping LinkedIn legale en B2B en 2026",
-  "step": [
-    {"@type": "HowToStep", "position": 1, "name": "Definir l'ICP", "text": "Listez taille d'entreprise, fonction du decideur, secteur et zone geographique pour cibler precisement."},
-    {"@type": "HowToStep", "position": 2, "name": "Construire la requete Sales Navigator", "text": "Utilisez les filtres pour isoler exactement votre cible a la source."},
-    {"@type": "HowToStep", "position": 3, "name": "Choisir l'outil conforme", "text": "Privilegiez Evaboot ou Manuela pour une traçabilite RGPD des la collecte."},
-    {"@type": "HowToStep", "position": 4, "name": "Limiter volume et cadence", "text": "Quelques centaines de profils par jour plutot qu'un moissonnage massif de nuit."},
-    {"@type": "HowToStep", "position": 5, "name": "Nettoyer et documenter", "text": "Dedoublonnez, verifiez les emails, conservez date et source de collecte."},
-    {"@type": "HowToStep", "position": 6, "name": "Informer et offrir un droit d'opposition", "text": "Indiquez la source dans le premier contact et ajoutez un lien de desinscription."},
-    {"@type": "HowToStep", "position": 7, "name": "Exploiter via le cold emailing", "text": "Lancez des sequences personnalisees pour convertir la base en rendez-vous."}
-  ]
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Dataset",
-  "name": "Comparatif outils de scraping LinkedIn B2B 2026",
-  "description": "Tableau comparatif de quatre outils (Phantombuster, Evaboot, Apollo, Manuela) selon positionnement, source, conformite RGPD, prix et usage ideal.",
-  "creator": {"@type": "Organization", "name": "Nana Intelligence"},
-  "datePublished": "2026-09-08",
-  "distribution": [
-    {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://nana-intelligence.fr/blog/scraping-linkedin-methodes-legales"}
-  ]
-}
-</script>
     `
   },
   {
@@ -1798,67 +1753,6 @@ export const blogPosts = [
 <p><a href="/contact/"><strong>Prenez rendez-vous pour un audit gratuit de 30 minutes</strong></a> — nous identifierons vos 3 quick wins prioritaires sans engagement. Ou si vous préférez une vision complète, <a href="/services/automatisation-sales/"><strong>découvrez notre service d'automatisation des ventes</strong></a> qui intègre un audit initial approfondi.</p>
 
 <p><strong>🎯 Audit gratuit : </strong><a href="/contact/">Contactez-nous dès maintenant</a> et recevez votre diagnostic personnalisé sous 48h.</p>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Combien coûte un audit de prospection commerciale pour une PME ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Le coût d'un audit de prospection varie entre 500 € et 2 500 € selon la complexité de votre organisation et la profondeur de l'analyse. Chez Nana Intelligence, nous proposons un audit gratuit de 30 minutes pour identifier vos quick wins les plus urgents, suivi d'un audit complet à partir de 800 €. L'investissement est généralement rentabilisé en moins de 2 semaines grâce aux gains de productivité immédiats."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "À quelle fréquence faut-il refaire un audit de prospection ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Nous recommandons un audit complet tous les trimestres, avec un suivi mensuel des métriques clés. Les marchés B2B évoluent rapidement — ce qui fonctionnait il y a 3 mois peut être inefficient aujourd'hui. Les entreprises qui auditent leur prospection 4 fois par an maintiennent en moyenne 23% de croissance commerciale supplémentaire par rapport à celles qui n'auditent qu'une fois par an."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Un audit de prospection peut-il se faire en interne ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, certaines PME réalisent des audits internes avec leurs outils CRM. Cependant, un regard externe apporte une objectivité précieuse — 68% des problèmes de prospection sont des « angles morts » invisibles pour les équipes internes. Un audit externe identifie en moyenne 2,4 problèmes supplémentaires par rapport à un audit interne. Nous recommandons un audit externe initial, puis des auto-audits internes trimestriels."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quels outils recommandez-vous pour automatiser le suivi post-audit ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pour les PME B2B, nous recommandons un stack léger : un CRM simple (HubSpot Free ou Pipedrive), un outil d'email tracking (Mailtrack ou Yesware), et LinkedIn Sales Navigator pour l'enrichissement de données. L'essentiel n'est pas l'outil mais la régularité du suivi. Une PME qui suit ses métriques hebdomadairement avec Excel performe mieux qu'une entreprise qui investit 500 €/mois dans un CRM qu'elle n'utilise pas."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment savoir si ma prospection a besoin d'un audit ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Signaux qu'un audit est nécessaire : votre taux de réponse cold email est inférieur à 5%, vous n'avez pas de processus documenté de relance, vos équipes commerciales passent plus de 30% de leur temps à chercher des prospects plutôt qu'à les convertir, ou votre coût par lead qualifié dépasse 150 €. Si au moins 2 de ces signaux sont présents, un audit rapide peut transformer votre performance commerciale."
-      }
-    }
-  ]
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Speakable",
-  "name": "Audit prospection commerciale PME",
-  "speakable": {
-    "@type": "SpeakableSpecification",
-    "cssSelector": [".article-intro", ".article-conclusion"]
-  }
-}
-</script>
     `
   },
   {
@@ -2427,55 +2321,6 @@ export const blogPosts = [
       { "@type": "WebPage", "url": "/contact/", "name": "Contactez Nana Intelligence" },
     ],
     content: `
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Quelle est la différence entre RPA et IA ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "La RPA exécute des tâches structurées selon des règles prédéfinies. L'IA analyse des données non structurées, comprend le contexte et prend des décisions. Leur convergence crée des workflows autonomes capables d'exécuter ET de décider."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "La convergence RPA et IA est-elle adaptée aux PME ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolument. Les plateformes no-code comme Make et n8n permettent aux PME de déployer des workflows RPA + IA sans équipe technique dédiée. L'investissement est modéré et le ROI peut être atteint en 2 à 3 mois."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien coûte l'implémentation d'un projet RPA + IA en PME ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pour un pilote sur un processus unique, comptez entre 2 000 et 5 000 €. Un déploiement plus large peut aller de 10 000 à 30 000 € avec un ROI généralement atteint en 4 à 6 mois."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quels sont les risques principaux de l'automatisation IA ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Les principaux risques sont la dépendance à un seul fournisseur, la conformité RGPD et AI Act, et la qualité des données d'entrée. Une gouvernance claire et des tests rigoureux avant généralisation sont indispensables."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment mesurer le ROI d'un projet de convergence RPA et IA ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Mesurez le temps gagné, le taux d'erreur réduit, le volume de tâches traitées et le coût unitaire avant/après. Un bon projet délivre un ROI mesurable dès les 3 premiers mois."
-      }
-    }
-  ]
-}
-</script>
-
 <p class="speakable-summary">La convergence RPA et IA est la tendance majeure de l'automatisation en 2026. Les PME qui combinent Robots Process Automation et intelligence artificielle cognitive réduisent de 40% le temps consacré aux tâches à faible valeur ajoutée en seulement 3 mois.</p>
 
 <p>L'automatisation des processus métier a franchi un cap décisif en 2026. La Robotic Process Automation (RPA) traditionnelle — ces robots logiques qui exécutent des tâches répétitives — rencontre désormais l'intelligence artificielle cognitive pour créer des <strong>workflows véritablement autonomes</strong>. Cette convergence n'est plus une promesse technologique : c'est une réalité industrielle qui redéfinit la productivité des entreprises, y compris les PME.</p>
@@ -2598,17 +2443,6 @@ export const blogPosts = [
 <p>Les risques principaux sont les dérives (erreurs en boucle, décisions hors cadre) et le manque de traçabilité. Les garde-fous : journalisation des décisions, validation humaine sur les actions sensibles, et seuil d'erreur déclenchant un repli automatique.</p>
 <h2>Et maintenant ?</h2>
 <p>L'hyper-automatisation n'est plus un projet de recherche, c'est une option disponible cet après-midi pour votre PME. Le seul vrai risque, c'est de laisser vos concurrents la déployer les premiers. <a href="/contact/">Contactez Nana Intelligence</a> pour un audit gratuit de vos processus et repartez avec une feuille de route d'automatisation réaliste.</p>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type": "Question", "name": "Quelle différence entre automatisation classique et hyper-automatisation ?", "acceptedAnswer": {"@type": "Answer", "text": "L'automatisation classique exécute une suite d'étapes prédéfinies et figées. L'hyper-automatisation greffe un modèle d'IA sur le workflow : il comprend le contexte, prend des décisions et s'adapte sans reprogrammation."}},
-    {"@type": "Question", "name": "Faut-il des compétences techniques pour déployer ces agents ?", "acceptedAnswer": {"@type": "Answer", "text": "Non, pas obligatoirement. Les orchestrateurs no-code (Make, Zapier, n8n) permettent de brancher un modèle d'IA sur un workflow sans coder. Pour des cas complexes, faire appel à un prestataire spécialisé accélère le déploiement."}},
-    {"@type": "Question", "name": "Quels risques et garde-fous pour l'hyper-automatisation ?", "acceptedAnswer": {"@type": "Answer", "text": "Les risques principaux sont les dérives et le manque de traçabilité. Les garde-fous : journalisation des décisions, validation humaine sur les actions sensibles, et seuil d'erreur déclenchant un repli automatique."}}
-  ]
-}
-</script>
     `
   }
 ];

@@ -33,19 +33,49 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 function getJsonLd(data: typeof agenciesData[string]) {
+  const isMarseille = data.slug === "marseille";
   return {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": `Nana Intelligence - Agence ${data.cityName}`,
+    "@type": "ProfessionalService",
+    "@id": `https://nana-intelligence.fr/agence-lead-generation/${data.slug}/#professional-service`,
+    "name": `Nana Intelligence — Agence Prospection B2B ${data.cityName}`,
     "description": data.heroSubtitle,
-    "url": `https://nana-intelligence.fr/agence-lead-generation/${data.slug}`,
+    "url": `https://nana-intelligence.fr/agence-lead-generation/${data.slug}/`,
+    "image": "https://nana-intelligence.fr/img/logo-icon.png",
+    "email": "contact@nana-intelligence.fr",
+    "priceRange": "€€",
     "parentOrganization": {
       "@type": "Organization",
+      "@id": "https://nana-intelligence.fr/#organization",
       "name": "Nana Intelligence",
-      "url": "https://nana-intelligence.fr"
+      "url": "https://nana-intelligence.fr/",
     },
-    "areaServed": { "@type": "City", "name": data.cityName },
-    "serviceArea": { "@type": "State", "name": "Provence-Alpes-Côte d'Azur" }
+    ...(isMarseille
+      ? {
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Marseille",
+            "addressRegion": "Provence-Alpes-Côte d'Azur",
+            "addressCountry": "FR",
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 43.2965,
+            "longitude": 5.3698,
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "09:00",
+            "closes": "18:00",
+          },
+        }
+      : {}),
+    "areaServed": [
+      { "@type": "City", "name": data.cityName },
+      { "@type": "AdministrativeArea", "name": "Provence-Alpes-Côte d'Azur" },
+      ...(isMarseille ? [{ "@type": "Country", "name": "France" }] : []),
+    ],
   };
 }
 
@@ -54,10 +84,10 @@ function getBreadcrumb(data: typeof agenciesData[string]) {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr" },
-      { "@type": "ListItem", "position": 2, "name": "Agences", "item": "https://nana-intelligence.fr/agence-lead-generation" },
-      { "@type": "ListItem", "position": 3, "name": data.cityName, "item": `https://nana-intelligence.fr/agence-lead-generation/${data.slug}` }
-    ]
+      { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://nana-intelligence.fr/" },
+      { "@type": "ListItem", "position": 2, "name": "Agences", "item": "https://nana-intelligence.fr/agence-lead-generation/" },
+      { "@type": "ListItem", "position": 3, "name": data.cityName, "item": `https://nana-intelligence.fr/agence-lead-generation/${data.slug}/` },
+    ],
   };
 }
 

@@ -39,11 +39,18 @@ export default function ContactForm() {
       });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
-      trackEvent("generate_lead");
-      try { window.location.href = "/merci/"; } catch {}
       setStatus("success");
       form.reset();
       setFormStarted(false);
+      trackEvent(
+        "generate_lead",
+        { form_source: "contact_form", page: "/contact/" },
+        () => {
+          try {
+            window.location.href = "/merci/";
+          } catch {}
+        }
+      );
     } catch (err) {
       trackEvent("form_error", { message: String(err) });
       setStatus("error");
