@@ -1,6 +1,6 @@
 # Check-list SEO — nana-intelligence.fr
 
-Mise à jour : 06/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher ici quand une tâche passe à « fait ».
+Mise à jour : 07/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher ici quand une tâche passe à « fait ».
 
 ## Fait
 
@@ -24,18 +24,18 @@ Mise à jour : 06/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 - [x] T05 — Données structurées `Organization` et `ProfessionalService` (accueil + 4 pages villes), suppression des faux téléphones, du double `LocalBusiness`, du `HowTo` erroné et de 7 blocs JSON-LD inline doublons/invalides (PR #105, 06/12)
 - [x] Lot A technique (PR #105, 06/12) — fix `/services/` (36 `\uXXXX` + contraste), payload `/blog/` (-71,5 %), menu mobile, retrait SEOJuice (82 liens footer + script/pixel), sécurisation `generate_lead`, formulaires Newsletter, vouvoiement `ChatWidget`, alignement `robots.txt`
 - [x] T01 — Contrôle J+7 (7/9 URLs indexées), sitemap GSC réparé (0 erreur, 41 URLs téléchargées le 06/12) et demandes d'indexation faites par Jimmy pour `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`
+- [x] S01 — Réécriture de `/services/cold-emailing-b2b/` en « Agence cold emailing B2B » (service Asmoweb hors `<title>`, 4 piliers, bloc GEO, 6 FAQ, maillage vers S02 et satellites — PR #106, 07/12)
+- [x] S02 — Création de `/services/setup-cold-email/` « Setup et infrastructure cold email » (propriété 100 % client, Emelia/Lemlist/DNS/warm-up, 6 FAQ, maillage sitewide, sitemap porté à 42 URLs — PR #106, 07/12)
+- [x] Maillage cocons blog (5 liens thématiques par article, 0 lien vers les 8 articles IA/RPA depuis les articles métier, bloc Pages clés) + réécriture `public/llms.txt` + correctif H2 des autres services (PR #106, 07/12)
 
 ## À faire — technique (semaines 1 et 2)
 
 - [ ] T06 — Audit Lighthouse mobile des 4 pages argent
 - [ ] T07 — Gel des URL et des balises appliqué par toute l'équipe
-- [ ] Rediriger `asmoweb.fr` en 301 vers `/services/setup-cold-email/` (dès fusion S02 en prod)
+- [ ] Rediriger `asmoweb.fr` en 301 vers `/services/setup-cold-email/` (S02 en prod le 07/12 — prêt à activer)
 
 ## À faire — pages argent (semaines 2 à 4)
 
-- [ ] S01 — Réécrire `/services/cold-emailing-b2b/` en « Agence cold emailing B2B » (service Asmoweb) — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
-- [ ] S02 — Créer `/services/setup-cold-email/` « Setup et infrastructure cold email » — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
-- [ ] Maillage cocons blog + `public/llms.txt` — prêt sur branche `feat/seo-lot-b-s01-s02-cocons-llms` (en revue Jimmy)
 - [ ] S03 — Renforcer `/agence-lead-generation/marseille/` (angle cold email, preuves, FAQ)
 - [ ] S04 — Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux villes
 

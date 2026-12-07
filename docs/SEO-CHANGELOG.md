@@ -10,7 +10,7 @@ Ce fichier est la source de vérité pour la coordination SEO entre agents (Code
 - Exclure les URLs numériques héritées `/blog/{id}` du référencement (canoniques vers les nouveaux slugs sémantiques).
 - Garder les pages villes comme hub de conversion avec CTA `generate_lead` actif.
 
-## 2026-12-06 - Lot B1 : S01, S02, cocons blog et llms.txt (branche `feat/seo-lot-b-s01-s02-cocons-llms`, en revue Jimmy)
+## 2026-12-07 - Lot B1 : S01, S02, cocons blog et llms.txt (PR #106 déployée en production)
 
 - **T01 (contrôle sitemap GSC) :** `https://nana-intelligence.fr/sitemap.xml` téléchargé sans erreur par Google le 06/12 (`isPending: False`, `errors: 0`, `warnings: 0`, 41 URLs) et demandes d'indexation effectuées par Jimmy pour `/services/`, `/services/accompagnement-seo/` et `/services/automatisation-sales/`.
 - **S01 — `/services/cold-emailing-b2b/` (Cluster C1, Pilier A) :** réécriture complète en « Agence Cold Emailing B2B » intégrant Asmoweb (hors `<title>`), bloc « En bref » citable GEO/AISO, 4 sections avec vrais `<h2>` PAA (dont les 4 piliers), FAQ 6 questions, maillage vers `S02` et 6 satellites/guides, `title` 56 car. / `meta` 147 car., JSON-LD `Service` + `BreadcrumbList` + `FAQPage` + `WebPage/Speakable`.
