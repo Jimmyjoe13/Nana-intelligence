@@ -22,8 +22,8 @@ Chaque tâche cite les mots-clés de `MOTS_CLES.csv` qu'elle sert. Statuts : `à
 |---|---|---|---|---|
 | S01 | Réécrire `/services/cold-emailing-b2b/` en page « Agence cold emailing B2B » : offre, 4 piliers, preuves chiffrées, FAQ, appel à l'action | C1 | Léa + Caro, validation Jimmy | **fait le 07/12** (PR #106) |
 | S02 | Créer `/services/setup-cold-email/` « Setup et infrastructure cold email » : domaines, boîtes, DNS, warm-up, outil d'envoi, ce qui est livré | C2 | Léa, validation Jimmy | **fait le 07/12** (PR #106) |
-| S03 | Renforcer `/agence-lead-generation/marseille/` : ajouter l'angle cold email, preuves locales, FAQ, lien vers S01 et S02 | C8 | Léa + Caro | à faire |
-| S04 | Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux 4 villes | C9 | Léa | à faire |
+| S03 | Renforcer `/agence-lead-generation/marseille/` : ajouter l'angle cold email, preuves locales, FAQ, lien vers S01 et S02 | C8 | Léa + Caro | en revue Jimmy (branche `feat/seo-lot-b2-s03-s04-marseille-hub`, 07/12) |
+| S04 | Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux 4 villes | C9 | Léa | en revue Jimmy (branche `feat/seo-lot-b2-s03-s04-marseille-hub`, 07/12) |
 
 ## Phase 2 — Satellites prioritaires (semaines 4 à 8, un contenu par semaine)
 
