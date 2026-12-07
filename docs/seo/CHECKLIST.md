@@ -36,8 +36,8 @@ Mise à jour : 07/12/2026. Détail des tâches : `FEUILLE_DE_ROUTE.md`. Cocher i
 
 ## À faire — pages argent (semaines 2 à 4)
 
-- [ ] S03 — Renforcer `/agence-lead-generation/marseille/` (angle cold email, preuves, FAQ)
-- [ ] S04 — Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux villes
+- [ ] S03 — Renforcer `/agence-lead-generation/marseille/` (angle cold email, preuves, FAQ, liens S01/S02) — prêt sur branche `feat/seo-lot-b2-s03-s04-marseille-hub` (en revue Jimmy)
+- [ ] S04 — Renforcer le hub `/agence-lead-generation/` et le relier à S01 et aux villes — prêt sur branche `feat/seo-lot-b2-s03-s04-marseille-hub` (en revue Jimmy)
 
 ## À faire — contenus (semaines 4 à 12, un par semaine)
 
