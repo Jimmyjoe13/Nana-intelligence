@@ -73,6 +73,23 @@ function getFaqJsonLd(data: typeof serviceDetails[string]) {
   };
 }
 
+function getWebPageSpeakableJsonLd(data: typeof serviceDetails[string]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "url": `https://nana-intelligence.fr/services/${data.slug}/`,
+    "name": data.heroTitle,
+    "isPartOf": {
+      "@type": "Organization",
+      "@id": "https://nana-intelligence.fr/#organization",
+    },
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", "section p"],
+    },
+  };
+}
+
 export default function ServiceDetailPage({ params }: Props) {
   const data = serviceDetails[params.slug];
   if (!data) notFound();
@@ -82,41 +99,129 @@ export default function ServiceDetailPage({ params }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getJsonLd(data)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getBreadcrumb(data)) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getFaqJsonLd(data)) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebPageSpeakableJsonLd(data)) }} />
 
       {/* Hero */}
       <section className="bg-cream pt-20 pb-32 border-b-[1.5px] border-ink">
-        <div className="max-w-[1400px] mx-auto px-6 md:px-10">
+        <div className="max-w-[1400px] mx-auto px-6 md:px-10 flex flex-col gap-12">
           <PageHeader
             kicker={data.kicker}
             title={data.heroTitle}
             description={data.heroSubtitle}
             actions={[
-              <Link key="cta" href="/contact/">
-                <Button
-                  variant="primary"
-                  size="lg"
-                  icon={<ArrowRight size={20} />}
-                  trackLabel={`service_hero_${data.slug}`}
-                  sectionId="service_hero"
-                >
-                  Audit gratuit
-                </Button>
-              </Link>,
+              <div key="cta" className="flex flex-col gap-2 items-start">
+                <Link href="/contact/">
+                  <Button
+                    variant="primary"
+                    size="lg"
+                    icon={<ArrowRight size={20} />}
+                    trackLabel={`service_hero_${data.slug}`}
+                    sectionId="service_hero"
+                  >
+                    Obtenir mon audit gratuit 30 min
+                  </Button>
+                </Link>
+                <span className="font-mono text-[11px] uppercase tracking-wider text-ink-3">
+                  Sans engagement · Réponse sous 24h
+                </span>
+              </div>,
             ]}
           />
+
+          {data.summaryBox && (
+            <Box className="bg-cream-2 p-8 md:p-10 flex flex-col gap-6">
+              <div className="flex flex-col gap-1">
+                <span className="font-mono text-[11px] text-orange uppercase tracking-[0.15em] font-bold">
+                  {data.summaryBox.kicker}
+                </span>
+                <p className="font-display text-2xl font-medium text-ink">
+                  {data.summaryBox.title}
+                </p>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-4 border-t border-ink/15">
+                {data.summaryBox.items.map((item, idx) => (
+                  <div key={idx} className="flex flex-col gap-1">
+                    <span className="font-mono text-[10px] uppercase tracking-widest text-ink-3 font-bold">
+                      {item.label}
+                    </span>
+                    <span className="font-sans text-sm text-ink leading-snug">
+                      {item.value}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </Box>
+          )}
         </div>
       </section>
 
       {/* Content */}
       <section className="bg-cream-2 py-32 border-b-[1.5px] border-ink">
         <div className="max-w-[1400px] mx-auto px-6 md:px-10 grid grid-cols-1 lg:grid-cols-12 gap-20">
-          <div className="lg:col-span-7 flex flex-col gap-6 font-sans text-lg text-ink-2 leading-relaxed">
-            {data.detailedContent.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
-            <p className="pt-2">
-              Ce service s&apos;intègre dans notre offre globale de{" "}
-              <Link href="/agence-lead-generation/" className="text-orange hover:underline">prospection commerciale B2B</Link>.
+          <div className="lg:col-span-7 flex flex-col gap-10 font-sans text-lg text-ink-2 leading-relaxed">
+            {data.sections && data.sections.length > 0 ? (
+              data.sections.map((sec, idx) => (
+                <div key={idx} className="flex flex-col gap-5">
+                  <h2 className="font-display text-[32px] md:text-[40px] leading-[1.1] font-medium text-ink">
+                    {sec.heading}
+                  </h2>
+                  {sec.paragraphs.map((paragraph, pIdx) => (
+                    <p key={pIdx}>{paragraph}</p>
+                  ))}
+                  {sec.bullets && sec.bullets.length > 0 && (
+                    <ul className="flex flex-col gap-3 pl-1 pt-1">
+                      {sec.bullets.map((bullet, bIdx) => (
+                        <li key={bIdx} className="flex items-start gap-3 text-base text-ink-2">
+                          <span className="mt-1.5 h-2 w-2 shrink-0 bg-orange" aria-hidden="true" />
+                          <span>{bullet}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))
+            ) : (
+              <div className="flex flex-col gap-6">
+                <h2 className="font-display text-[32px] md:text-[40px] leading-[1.1] font-medium text-ink">
+                  Notre approche {data.name}
+                </h2>
+                {data.detailedContent.map((paragraph, i) => (
+                  <p key={i}>{paragraph}</p>
+                ))}
+              </div>
+            )}
+
+            {data.crossPillarLink && (
+              <Box className="bg-cream p-6 md:p-8 flex flex-col gap-3">
+                <p className="text-base text-ink-2">
+                  {data.crossPillarLink.intro}{" "}
+                  <Link href={data.crossPillarLink.href} className="text-orange font-medium hover:underline">
+                    {data.crossPillarLink.label} →
+                  </Link>
+                </p>
+              </Box>
+            )}
+
+            {data.relatedGuides && data.relatedGuides.length > 0 && (
+              <div className="flex flex-col gap-4 pt-4 border-t border-ink/15">
+                <h3 className="font-mono text-xs uppercase tracking-[0.15em] text-ink font-bold">
+                  Guides et ressources complémentaires
+                </h3>
+                <ul className="flex flex-col gap-2 text-base">
+                  {data.relatedGuides.map((g) => (
+                    <li key={g.href}>
+                      <Link href={g.href} className="text-orange hover:underline">
+                        → {g.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            <p className="pt-4 border-t border-ink/15 text-base">
+              Ce service s&apos;intègre dans notre offre globale d&apos;
+              <Link href="/agence-lead-generation/" className="text-orange hover:underline">agence de prospection B2B</Link>.
               Consultez aussi nos <Link href="/blog/" className="text-orange hover:underline">guides prospection B2B</Link>.
               Découvrez aussi nos autres services :{" "}
               {Object.values(serviceDetails)
@@ -129,8 +234,8 @@ export default function ServiceDetailPage({ params }: Props) {
                 ))}
               .
             </p>
-            <p className="pt-2">
-              Ce service est disponible dans toutes nos agences PACA :{" "}
+            <p className="text-base">
+              Ce service est déployé dans toute la France ainsi que dans nos agences PACA :{" "}
               {agencyCityLinks.map((city, i) => (
                 <span key={city.href}>
                   <Link href={city.href} className="text-orange hover:underline">{city.label}</Link>
@@ -164,6 +269,9 @@ export default function ServiceDetailPage({ params }: Props) {
                   Démarrer mon projet
                 </Button>
               </Link>
+              <p className="font-mono text-[10px] uppercase tracking-wider text-ink-3 text-center">
+                Audit 30 min offert · Sans engagement · Réponse sous 24h
+              </p>
             </Box>
           </div>
         </div>
@@ -209,6 +317,9 @@ export default function ServiceDetailPage({ params }: Props) {
                 Obtenir mon audit gratuit 30 min
               </Button>
             </Link>
+            <p className="font-mono text-[11px] text-cream/50 uppercase tracking-[0.12em]">
+              Zéro engagement · Réponse sous 24h · Données jamais partagées
+            </p>
           </Box>
         </div>
       </section>

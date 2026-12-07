@@ -219,7 +219,8 @@ export function SiteLayout({ children }: { children: React.ReactNode }) {
               <div className="flex flex-col gap-6">
                 <span className="font-mono text-[11px] font-bold uppercase tracking-widest text-cream/40">Services</span>
                 <nav aria-label="Services" className="flex flex-col gap-4">
-                  <Link href="/services/cold-emailing-b2b/" className="text-[14px] hover:text-orange transition-colors">Cold Emailing B2B</Link>
+                  <Link href="/services/cold-emailing-b2b/" className="text-[14px] hover:text-orange transition-colors">Agence Cold Emailing B2B</Link>
+                  <Link href="/services/setup-cold-email/" className="text-[14px] hover:text-orange transition-colors">Setup Cold Email</Link>
                   <Link href="/services/scraping-b2b/" className="text-[14px] hover:text-orange transition-colors">Scraping &amp; Data B2B</Link>
                   <Link href="/services/automatisation-sales/" className="text-[14px] hover:text-orange transition-colors">Automatisation Sales</Link>
                   <Link href="/services/accompagnement-seo/" className="text-[14px] hover:text-orange transition-colors">Accompagnement SEO</Link>

@@ -1,19 +1,19 @@
 ﻿mot_cle;cluster;intention;demande_estimee;page_cible;priorite;position_gsc;impressions_16m;statut
-agence cold email;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;35.8;8;à faire
-agence cold emailing;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;;0;à faire
-agence cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
-prestataire cold emailing;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
-prestataire cold email b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;à faire
-cold emailing b2b;C1 Agence cold email;Mixte;Moyenne;/services/cold-emailing-b2b/;P1;20.7;6;à faire
-campagne cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;47.1;29;à faire
-externaliser cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;à faire
-agence emailing b2b;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P2;43.5;2;à faire
-agence prospection email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;à faire
-freelance cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P3;;0;à faire
-setup cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
-infrastructure cold email;C2 Setup & infrastructure;Mixte;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
-mise en place cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/ (à créer);P1;;0;à faire
-configuration cold email;C2 Setup & infrastructure;Informationnelle;Faible;/services/setup-cold-email/ (à créer);P2;;0;à faire
+agence cold email;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;35.8;8;fait
+agence cold emailing;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P1;;0;fait
+agence cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;fait
+prestataire cold emailing;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;fait
+prestataire cold email b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;;0;fait
+cold emailing b2b;C1 Agence cold email;Mixte;Moyenne;/services/cold-emailing-b2b/;P1;20.7;6;fait
+campagne cold emailing b2b;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P1;47.1;29;fait
+externaliser cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;fait
+agence emailing b2b;C1 Agence cold email;Transactionnelle;Moyenne;/services/cold-emailing-b2b/;P2;43.5;2;fait
+agence prospection email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P2;;0;fait
+freelance cold email;C1 Agence cold email;Transactionnelle;Faible;/services/cold-emailing-b2b/;P3;;0;fait
+setup cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/;P1;;0;fait
+infrastructure cold email;C2 Setup & infrastructure;Mixte;Faible;/services/setup-cold-email/;P1;;0;fait
+mise en place cold email;C2 Setup & infrastructure;Transactionnelle;Faible;/services/setup-cold-email/;P1;;0;fait
+configuration cold email;C2 Setup & infrastructure;Informationnelle;Faible;/services/setup-cold-email/;P2;;0;fait
 nom de domaine cold email;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P1;;0;à faire
 domaine secondaire prospection;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P2;;0;à faire
 combien de boîtes mail pour cold email;C2 Setup & infrastructure;Informationnelle;Faible;/blog/domaines-boites-cold-email/ (à créer);P2;;0;à faire

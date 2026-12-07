@@ -25,6 +25,54 @@ const AUTHOR = {
   },
 };
 
+// Maillage en cocons thématiques (règle n°6 docs/seo/AGENTS.md) :
+// Limite la sidebar à 5 articles du même cluster et empêche la dilution vers les 8 articles IA/RPA hors stratégie.
+const OFF_TOPIC_POST_IDS = new Set([11, 16, 17, 18, 23, 24, 26, 27]);
+
+const CLUSTER_GROUPS: number[][] = [
+  // C1/C4/C6 : Cold emailing, scripts, benchmarks, prix et choix d'agence
+  [2, 13, 19, 25, 1, 9, 12],
+  // Data, scraping, ICP et LinkedIn B2B
+  [3, 20, 7, 6, 14, 8],
+  // Prospection B2B, PACA et automatisation pipeline
+  [10, 15, 21, 5, 22, 4, 8, 12],
+];
+
+const CORE_PILLAR_POST_IDS = [2, 13, 19, 25, 12, 9];
+
+function getRelatedClusterPosts(
+  current: typeof blogPosts[number],
+  allPosts: typeof blogPosts,
+  limit = 5
+) {
+  const byId = new Map(allPosts.map((p) => [p.id, p]));
+  const picked: typeof blogPosts = [];
+  const seen = new Set<number>([current.id]);
+
+  const addIds = (ids: number[]) => {
+    for (const id of ids) {
+      if (picked.length >= limit) break;
+      if (seen.has(id) || OFF_TOPIC_POST_IDS.has(id)) continue;
+      const found = byId.get(id);
+      if (found) {
+        picked.push(found);
+        seen.add(id);
+      }
+    }
+  };
+
+  if (OFF_TOPIC_POST_IDS.has(current.id)) {
+    // Les articles hors stratégie renvoient leur autorité vers les articles piliers Cold Email & Agence
+    addIds(CORE_PILLAR_POST_IDS);
+  } else {
+    const group = CLUSTER_GROUPS.find((g) => g.includes(current.id));
+    if (group) addIds(group);
+    addIds(CORE_PILLAR_POST_IDS);
+  }
+
+  return picked;
+}
+
 interface Props {
   params: { slug: string };
 }
@@ -319,14 +367,39 @@ export default function BlogPostPage({ params }: Props) {
               <NewsletterForm />
             </div>
 
+            <div className="flex flex-col gap-5 p-2">
+              <span className="font-mono text-[11px] text-ink-3 uppercase font-bold border-b border-cream-3 pb-2">
+                Pages clés Nana Intelligence
+              </span>
+              <div className="flex flex-col gap-3">
+                <Link href="/services/cold-emailing-b2b/" className="font-mono text-[12px] font-bold text-orange hover:underline">
+                  → Agence Cold Emailing B2B
+                </Link>
+                <Link href="/services/setup-cold-email/" className="font-mono text-[12px] font-bold text-orange hover:underline">
+                  → Setup &amp; Infrastructure Cold Email
+                </Link>
+                <Link href="/agence-lead-generation/" className="font-mono text-[12px] font-bold text-ink hover:text-orange transition-colors">
+                  → Agence de prospection B2B
+                </Link>
+                <Link href="/agence-lead-generation/marseille/" className="font-mono text-[12px] font-bold text-ink hover:text-orange transition-colors">
+                  → Agence prospection B2B Marseille
+                </Link>
+              </div>
+            </div>
+
             <div className="flex flex-col gap-6 p-2">
-               <span className="font-mono text-[11px] text-ink-3 uppercase font-bold border-b border-cream-3 pb-2">Articles récents</span>
-               {blogPosts.filter(p => p.id !== post.id).map(p => (
-                 <Link key={p.id} href={`/blog/${p.slug || p.id}/`} className="flex flex-col gap-1 group">
-                    <span className="font-display text-[17px] group-hover:text-orange transition-colors leading-tight">{p.title}</span>
-                    <span className="font-mono text-[10px] text-ink-4 uppercase">{p.date}</span>
-                 </Link>
-               ))}
+              <span className="font-mono text-[11px] text-ink-3 uppercase font-bold border-b border-cream-3 pb-2">
+                Guides liés du même thème
+              </span>
+              {getRelatedClusterPosts(post, blogPosts, 5).map((p) => (
+                <Link key={p.id} href={`/blog/${p.slug || p.id}/`} className="flex flex-col gap-1 group">
+                  <span className="font-display text-[17px] group-hover:text-orange transition-colors leading-tight">{p.title}</span>
+                  <span className="font-mono text-[10px] text-ink-4 uppercase">{p.category} · {p.date}</span>
+                </Link>
+              ))}
+              <Link href="/blog/" className="font-mono text-[11px] uppercase tracking-widest font-bold text-orange hover:underline pt-2">
+                Voir tous les guides →
+              </Link>
             </div>
           </aside>
         </div>
@@ -338,10 +411,11 @@ export default function BlogPostPage({ params }: Props) {
           <div className="flex flex-col gap-6">
             <span className="font-mono text-[11px] text-orange uppercase tracking-[0.2em] font-bold">Services associés</span>
             <div className="flex flex-wrap gap-4">
-              <Link href="/services/cold-emailing-b2b/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Cold Emailing B2B →</Link>
+              <Link href="/services/cold-emailing-b2b/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Agence Cold Emailing B2B →</Link>
+              <Link href="/services/setup-cold-email/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Setup Cold Email →</Link>
               <Link href="/services/scraping-b2b/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Scraping B2B →</Link>
               <Link href="/services/automatisation-sales/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Automatisation Sales →</Link>
-              <Link href="/agence-lead-generation/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Agence Lead PACA →</Link>
+              <Link href="/agence-lead-generation/" className="font-mono text-[12px] text-ink uppercase tracking-widest font-bold border border-ink/20 px-5 py-3 hover:border-orange hover:text-orange transition-colors">Agence Prospection B2B →</Link>
             </div>
           </div>
         </div>
